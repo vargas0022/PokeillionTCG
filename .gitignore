@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+.vercel
+.env
+.env.local
+.env.*.local
+*.log
+data/runtime-state.json
+tsconfig.tsbuildinfo
+.DS_Store

@@ -27,7 +27,7 @@ npm run build
 npm run dev
 ```
 
-Copy `.env.example` to `.env.local` when you want a database or a cron secret. Without Supabase credentials the server keeps state in memory and loads the reviewed days from `data/reviewed-days/`. That is enough to play today's set in one Node process.
+Copy `.env.example` to `.env.local` when you want a database or a cron secret. `npm run dev` keeps state in memory and loads the reviewed days from `data/reviewed-days/` when Supabase credentials are absent. A production process refuses to boot without those credentials unless `ALLOW_MEMORY_STORE=1`.
 
 `LAUNCH_DATE` (UTC `YYYY-MM-DD`, default `2026-12-02`) is day 1.
 
@@ -39,7 +39,7 @@ Copy `.env.example` to `.env.local` when you want a database or a cron secret. W
 | `SUPABASE_SERVICE_ROLE_KEY` | server only | Service role key. Never expose this to the browser. |
 | `CRON_SECRET` | server | Bearer token for `GET /api/cron/daily` |
 | `LAUNCH_DATE` | server | UTC launch date used to number the daily |
-| `NEXT_PUBLIC_APP_NAME` | optional | Display hint. The real name is `APP_NAME` in `src/config/app.ts`. |
+| `ALLOW_MEMORY_STORE` | server | Set to `1` to allow the in-memory store when `NODE_ENV` is production. Without Supabase credentials, production refuses to boot. |
 
 Every player route requires the header `x-daily-pull: 1` and a UUID v4 `player`. Responses send `Cache-Control: no-store`.
 

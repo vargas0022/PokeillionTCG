@@ -13,6 +13,12 @@ import type {
 
 type Row = Record<string, unknown>;
 
+type PageQuery = {
+  eq: (column: string, value: string | number) => PageQuery;
+  order: (column: string) => PageQuery;
+  range: (from: number, to: number) => Promise<{ data: Row[] | null; error: { message: string } | null }>;
+};
+
 function must<T>(result: { data: T; error: { message: string } | null }): T {
   if (result.error) throw new Error(result.error.message);
   return result.data;
@@ -63,45 +69,7 @@ export class SupabaseGameStore implements GameStore {
 
   async insertDay(day: StoredDay): Promise<void> {
     if (await this.hasDay(day.day)) return;
-    must(
-      await this.db.from("days").insert({
-        day: day.day,
-        date: day.date,
-        label: day.label,
-        rarity_frozen: true,
-        finalized: false,
-      }),
-    );
-    must(
-      await this.db.from("day_prompts").insert(
-        day.prompts.map((prompt) => ({
-          day: day.day,
-          idx: prompt.idx,
-          text: prompt.text,
-          kind: prompt.kind,
-          noun: prompt.noun,
-          group_by: prompt.groupBy,
-          time_s: prompt.time,
-          template_id: prompt.templateId,
-          prompt_fingerprint: prompt.fingerprint,
-        })),
-      ),
-    );
-    const values = day.prompts.flatMap((prompt) =>
-      prompt.answers.map((answer) => ({
-        day: day.day,
-        idx: prompt.idx,
-        entity_id: answer.entityId,
-        display_name: answer.displayName,
-        points: answer.points,
-        tier: answer.tier,
-        pull: answer.pull,
-        weight: answer.weight,
-        representative_card: answer.card,
-        aliases: answer.aliases,
-      })),
-    );
-    if (values.length > 0) must(await this.db.from("day_answer_values").insert(values));
+    must(await this.db.rpc("insert_day_bundle", { p_payload: day }));
   }
 
   async hasDay(day: number): Promise<boolean> {
@@ -112,13 +80,13 @@ export class SupabaseGameStore implements GameStore {
   async getDay(day: number): Promise<StoredDay | null> {
     const dayRow = must(await this.db.from("days").select("*").eq("day", day).maybeSingle()) as Row | null;
     if (!dayRow) return null;
-    const prompts = must(await this.db.from("day_prompts").select("*").eq("day", day).order("idx")) as Row[];
-    const values = must(await this.db.from("day_answer_values").select("*").eq("day", day)) as Row[];
+    const prompts = await this.fetchAll("day_prompts", (query) => query.eq("day", day).order("idx"));
+    const values = await this.fetchAll("day_answer_values", (query) => query.eq("day", day));
     return {
       day,
       date: String(dayRow.date),
       label: String(dayRow.label),
-      reviewed: true,
+      reviewed: dayRow.reviewed !== false,
       prompts: prompts.map((prompt) => ({
         idx: Number(prompt.idx),
         text: String(prompt.text),
@@ -165,7 +133,12 @@ export class SupabaseGameStore implements GameStore {
   async ensureRun(player: string, day: number, startedAt: number): Promise<RunRow> {
     const existing = await this.getRun(player, day);
     if (existing) return existing;
-    must(await this.db.from("runs").insert({ player, day, started_at: new Date(startedAt).toISOString() }));
+    must(
+      await this.db.from("runs").upsert(
+        { player, day, started_at: new Date(startedAt).toISOString() },
+        { onConflict: "player,day", ignoreDuplicates: true },
+      ),
+    );
     const created = await this.getRun(player, day);
     if (!created) throw new Error("run missing");
     return created;
@@ -204,12 +177,15 @@ export class SupabaseGameStore implements GameStore {
     const existing = await this.getPrompt(player, day, idx);
     if (existing) return existing;
     must(
-      await this.db.from("run_prompts").insert({
-        player,
-        day,
-        idx,
-        started_at: new Date(startedAt).toISOString(),
-      }),
+      await this.db.from("run_prompts").upsert(
+        {
+          player,
+          day,
+          idx,
+          started_at: new Date(startedAt).toISOString(),
+        },
+        { onConflict: "player,day,idx", ignoreDuplicates: true },
+      ),
     );
     const created = await this.getPrompt(player, day, idx);
     if (!created) throw new Error("prompt missing");
@@ -271,53 +247,21 @@ export class SupabaseGameStore implements GameStore {
   }
 
   async finalizeDay(day: number): Promise<number> {
-    const claimed = must(
-      await this.db.from("days").update({ finalized: true }).eq("day", day).eq("finalized", false).select("day"),
-    ) as Row[];
-    if (claimed.length === 0) return 0;
-    const stored = await this.getDay(day);
-    if (!stored) return 0;
-    const prompts = must(await this.db.from("run_prompts").select("*").eq("day", day).eq("status", "valid")) as Row[];
-    const counts = new Map<string, { fingerprint: string; entityId: string; picks: number }>();
-    for (const row of prompts) {
-      if (row.entity_id == null) continue;
-      const prompt = stored.prompts.find((entry) => entry.idx === Number(row.idx));
-      if (!prompt) continue;
-      const entityId = String(row.entity_id);
-      const key = `${prompt.fingerprint}:${entityId}`;
-      const current = counts.get(key) ?? { fingerprint: prompt.fingerprint, entityId, picks: 0 };
-      current.picks += 1;
-      counts.set(key, current);
+    const data = must(await this.db.rpc("finalize_day_picks", { p_day: day }));
+    return Number(data ?? 0);
+  }
+
+  private async fetchAll(table: string, apply: (query: PageQuery) => PageQuery): Promise<Row[]> {
+    const pageSize = 1000;
+    const rows: Row[] = [];
+    for (let from = 0; ; from += pageSize) {
+      const selected = this.db.from(table).select("*") as unknown as PageQuery;
+      const data = must(await apply(selected).range(from, from + pageSize - 1)) as Row[] | null;
+      const page = data ?? [];
+      rows.push(...page);
+      if (page.length < pageSize) break;
     }
-    for (const count of counts.values()) {
-      const existing = must(
-        await this.db
-          .from("answer_pick_counts")
-          .select("*")
-          .eq("prompt_fingerprint", count.fingerprint)
-          .eq("entity_id", count.entityId)
-          .maybeSingle(),
-      ) as Row | null;
-      if (!existing) {
-        must(
-          await this.db.from("answer_pick_counts").insert({
-            prompt_fingerprint: count.fingerprint,
-            entity_id: count.entityId,
-            picks: count.picks,
-            days_seen: 1,
-          }),
-        );
-      } else {
-        must(
-          await this.db
-            .from("answer_pick_counts")
-            .update({ picks: Number(existing.picks ?? 0) + count.picks, days_seen: Number(existing.days_seen ?? 0) + 1 })
-            .eq("prompt_fingerprint", count.fingerprint)
-            .eq("entity_id", count.entityId),
-        );
-      }
-    }
-    return counts.size;
+    return rows;
   }
 
   async getPickCount(fingerprint: string, entityId: string): Promise<number> {
@@ -330,5 +274,12 @@ export class SupabaseGameStore implements GameStore {
         .maybeSingle(),
     ) as Row | null;
     return data ? Number(data.picks ?? 0) : 0;
+  }
+
+  async getPicks(fingerprint: string): Promise<Record<string, number>> {
+    const rows = await this.fetchAll("answer_pick_counts", (query) => query.eq("prompt_fingerprint", fingerprint));
+    const picks: Record<string, number> = {};
+    for (const row of rows) picks[String(row.entity_id)] = Number(row.picks ?? 0);
+    return picks;
   }
 }

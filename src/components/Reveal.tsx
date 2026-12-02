@@ -1,23 +1,55 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { TIER_GLYPH, TIER_LABEL } from "@/contract";
-import type { RevealView } from "@/lib/use-game";
+import type { RevealView } from "@/hooks/use-game";
 
-export function Reveal({ reveal, onNext }: { reveal: RevealView; onNext: () => void }) {
-  const [imageFailed, setImageFailed] = useState(false);
+function CardArt({
+  src,
+  alt,
+  tier,
+  name,
+}: {
+  src: string;
+  alt: string;
+  tier: RevealView["tier"];
+  name: string;
+}) {
+  const [failed, setFailed] = useState(false);
+  const imgRef = useRef<HTMLImageElement | null>(null);
 
   useEffect(() => {
-    setImageFailed(false);
-  }, [reveal.idx, reveal.card?.image]);
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) setFailed(true);
+  }, [src]);
 
+  if (failed) {
+    return (
+      <div className="pk-tile" data-tier={tier}>
+        <span>{TIER_GLYPH[tier]}</span>
+        <strong>{name}</strong>
+      </div>
+    );
+  }
+
+  return (
+    <img
+      key={src}
+      ref={imgRef}
+      src={src}
+      alt={alt}
+      onError={() => setFailed(true)}
+    />
+  );
+}
+
+export function Reveal({ reveal, onNext }: { reveal: RevealView; onNext: () => void }) {
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     const timer = window.setTimeout(onNext, 2800);
     return () => window.clearTimeout(timer);
   }, [onNext, reveal.idx]);
 
-  const showImage = Boolean(reveal.card?.image) && !imageFailed;
   return (
     <section className="pk-binder pk-reveal" aria-labelledby="pk-reveal-title">
       <p className="pk-kicker">
@@ -30,12 +62,8 @@ export function Reveal({ reveal, onNext }: { reveal: RevealView; onNext: () => v
       {reveal.groupName ? <p className="pk-meta">{reveal.groupName}</p> : null}
       {reveal.card ? (
         <figure className="pk-card">
-          {showImage ? (
-            <img
-              src={reveal.card.image ?? ""}
-              alt={reveal.card.name}
-              onError={() => setImageFailed(true)}
-            />
+          {reveal.card.image ? (
+            <CardArt src={reveal.card.image} alt={reveal.card.name} tier={reveal.tier} name={reveal.card.name} />
           ) : (
             <div className="pk-tile" data-tier={reveal.tier}>
               <span>{TIER_GLYPH[reveal.tier]}</span>

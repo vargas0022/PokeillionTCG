@@ -74,4 +74,5 @@ export interface GameStore {
   lockPrompt(args: LockArgs): Promise<LockResult>;
   finalizeDay(day: number): Promise<number>;
   getPickCount(fingerprint: string, entityId: string): Promise<number>;
+  getPicks(fingerprint: string): Promise<Record<string, number>>;
 }

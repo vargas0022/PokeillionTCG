@@ -4,6 +4,7 @@ import { describe, expect, it } from "vitest";
 import { TIER_POINTS } from "@/contract";
 import { loadSnapshot } from "../../scripts/load-snapshot";
 import { gateDay, gatePrompt } from "@/engine/gates";
+import { baseSpeciesKey } from "@/engine/species";
 import type { StoredDay } from "@/engine/materialize";
 import { scoreAnswers, histogram, blendWeights, rawPrior } from "@/engine/rarity";
 import { viableTemplates } from "@/engine/templates";
@@ -42,7 +43,19 @@ describe("prompt bank", () => {
       if (id === "pokemon-water-stage2") expect(names).toContain("Blastoise");
       if (id === "trainer-draw") expect(names).toContain("Professor's Research");
       if (id === "set-wizards") expect(names).toContain("Base");
+      if (id === "trainer-draw") {
+        expect(names).toContain("Iono");
+        expect(names).toContain("N");
+        expect(names).toContain("Judge");
+      }
     }
+  });
+
+  it("drops junk names and keeps one row per species", () => {
+    const names = catalog.pokemon.map((pokemon) => pokemon.name);
+    expect(names.some((name) => /_{3,}/.test(name))).toBe(false);
+    const seen = new Set(names.map((name) => baseSpeciesKey(name)));
+    expect(seen.size).toBe(names.length);
   });
 });
 
@@ -66,6 +79,11 @@ describe("reviewed days", () => {
       for (const prompt of day.prompts) {
         expect(prompt.time).toBe(20);
         expect(prompt.text).not.toMatch(/[—–]/);
+        if (prompt.groupBy === "pokemon") {
+          const species = prompt.answers.map((answer) => baseSpeciesKey(answer.displayName));
+          expect(new Set(species).size).toBe(species.length);
+          expect(species.every((key) => key.length > 0)).toBe(true);
+        }
         expect(
           gatePrompt({
             text: prompt.text,

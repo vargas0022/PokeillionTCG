@@ -6,7 +6,7 @@ import { Hud } from "@/components/Hud";
 import { Results } from "@/components/Results";
 import { Reveal } from "@/components/Reveal";
 import { TitleScreen } from "@/components/TitleScreen";
-import { useGame } from "@/lib/use-game";
+import { useGame } from "@/hooks/use-game";
 
 export function Game() {
   const game = useGame();
@@ -48,7 +48,7 @@ export function Game() {
         results={game.results}
         inputRef={game.inputRef}
         onSubmit={(answer) => void game.submit(answer, false)}
-        onConfirm={(name) => void game.submit(name, true)}
+        onConfirm={(entityId, name) => void game.submit(name, true, entityId)}
         onDismiss={() => {
           game.dismiss();
           game.inputRef.current?.focus();

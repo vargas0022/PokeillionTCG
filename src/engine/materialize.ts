@@ -33,7 +33,7 @@ export type StoredDay = {
   day: number;
   date: string;
   label: string;
-  reviewed: true;
+  reviewed: boolean;
   prompts: StoredPrompt[];
 };
 
@@ -93,6 +93,7 @@ export function materializePlannedDay(
   date: string,
   label: string,
   picksByFingerprint: Record<string, Record<string, number>> = {},
+  reviewed = true,
 ): StoredDay {
   const prompts = templateIds.map((id, index) => {
     const template = templateById(id);
@@ -102,5 +103,5 @@ export function materializePlannedDay(
   });
   const dayErrors = gateDay(prompts.map((prompt) => ({ kind: prompt.kind })));
   if (dayErrors.length > 0) throw new Error(`Day ${day} failed gates: ${dayErrors.join("; ")}`);
-  return { day, date, label, reviewed: true, prompts };
+  return { day, date, label, reviewed, prompts };
 }

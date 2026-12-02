@@ -216,4 +216,14 @@ export class MemoryStore implements GameStore {
   async getPickCount(fingerprint: string, entityId: string): Promise<number> {
     return this.picks.get(`${fingerprint}:${entityId}`) ?? 0;
   }
+
+  async getPicks(fingerprint: string): Promise<Record<string, number>> {
+    const prefix = `${fingerprint}:`;
+    const picks: Record<string, number> = {};
+    for (const [key, count] of this.picks) {
+      if (!key.startsWith(prefix)) continue;
+      picks[key.slice(prefix.length)] = count;
+    }
+    return picks;
+  }
 }

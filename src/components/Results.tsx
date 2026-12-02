@@ -34,8 +34,12 @@ export function Results({
   }, [summary.nextAt]);
 
   async function copyShare() {
-    await navigator.clipboard.writeText(summary.share);
-    setCopied(true);
+    try {
+      await navigator.clipboard.writeText(summary.share);
+      setCopied(true);
+    } catch {
+      setCopied(false);
+    }
   }
 
   async function webShare() {

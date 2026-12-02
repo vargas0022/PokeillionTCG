@@ -4,22 +4,22 @@ export const dynamic = "force-dynamic";
 export const revalidate = 0;
 export const runtime = "nodejs";
 
-export function GET(): Response {
+export function GET(): Promise<Response> {
   return handleNotFound();
 }
 
-export function POST(): Response {
+export function POST(): Promise<Response> {
   return handleNotFound();
 }
 
-export function PUT(): Response {
+export function PUT(): Promise<Response> {
   return handleNotFound();
 }
 
-export function PATCH(): Response {
+export function PATCH(): Promise<Response> {
   return handleNotFound();
 }
 
-export function DELETE(): Response {
+export function DELETE(): Promise<Response> {
   return handleNotFound();
 }

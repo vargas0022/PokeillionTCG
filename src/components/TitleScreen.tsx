@@ -33,7 +33,7 @@ export function TitleScreen({
       <p className="pk-tagline">{APP_TAGLINE}</p>
       <p className="pk-subtitle">{APP_SUBTITLE}</p>
       <p className="pk-meta">
-        {today.label} · {today.players.toLocaleString("en-US")} trainers today
+        {today.label} · {today.players === 1 ? "1 trainer today" : `${today.players.toLocaleString("en-US")} trainers today`}
       </p>
       <p className="pk-streak">
         <BadgeMark id={today.badge.worn} />

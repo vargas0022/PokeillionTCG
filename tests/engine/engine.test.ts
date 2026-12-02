@@ -227,6 +227,36 @@ describe("matching", () => {
     expect(hit).toMatchObject({ status: "valid", name: "Professor's Research" });
   });
 
+  it("returns invalid instead of choices when several catalog rows share a name", () => {
+    const hit = ask({
+      raw: "Arceus",
+      answers: [entity("pokemon:pikachu", "Pikachu", "pokemon")],
+      catalog: [
+        entity("pokemon:arceus", "Arceus", "pokemon", ["arceus"]),
+        entity("pokemon:arceus-v", "Arceus V", "pokemon", ["arceus"]),
+        entity("pokemon:arceus-vstar", "Arceus VSTAR", "pokemon", ["arceus"]),
+      ],
+    });
+    expect(hit.status).toBe("invalid");
+    if (hit.status === "invalid") expect(hit.entityId).toBeTruthy();
+  });
+
+  it("tracks a repeated string and a repeated entity as separate duplicate checks", () => {
+    const grass = [entity("pokemon:venusaur", "Venusaur", "pokemon"), entity("pokemon:charizard", "Charizard", "pokemon")];
+    const byString = ask({
+      raw: "Charizard",
+      answers: grass,
+      attempts: [{ normalized: "charizard", entityId: null, rejected: true }],
+    });
+    expect(byString.status).toBe("duplicate");
+    const byEntity = ask({
+      raw: "Charizard",
+      answers: grass,
+      attempts: [{ normalized: "charzard", entityId: "pokemon:charizard", rejected: true }],
+    });
+    expect(byEntity.status).toBe("duplicate");
+  });
+
   it("suggests a unique artist token without treating it as an alias", () => {
     const artist = entity("artist:mitsuhiro-arita", "Mitsuhiro Arita", "artist");
     const hit = ask({
@@ -284,6 +314,19 @@ describe("rarity", () => {
       { id: "e", weight: 1 },
     ]);
     expect(tied.some((row) => row.points === 30 || row.pull)).toBe(false);
+  });
+
+  it("does not award 30 when the unique rarest answer is uncommon", () => {
+    const scored = scoreAnswers([
+      { id: "popular", weight: 70 },
+      { id: "middle", weight: 20 },
+      { id: "tail", weight: 10 },
+    ]);
+    const tail = scored.find((row) => row.id === "tail");
+    expect(tail?.tier).toBe("uncommon");
+    expect(tail?.pull).toBe(false);
+    expect(tail?.points).toBeLessThan(30);
+    expect(scored.some((row) => row.points === 30)).toBe(false);
   });
 
   it("does not award 30 when the rarest answer is still common", () => {

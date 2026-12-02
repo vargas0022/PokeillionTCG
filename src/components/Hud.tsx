@@ -5,7 +5,7 @@ import { TIER_GLYPH, TIER_LABEL, type Tier } from "@/contract";
 import { hudLabel } from "@/engine/milestones";
 import { Timer } from "@/components/Timer";
 import type { LockedResult } from "@/contract";
-import type { PlayView } from "@/lib/use-game";
+import type { PlayView } from "@/hooks/use-game";
 
 export function Hud({
   play,
@@ -20,7 +20,7 @@ export function Hud({
   results: LockedResult[];
   inputRef: RefObject<HTMLInputElement | null>;
   onSubmit: (answer: string) => void;
-  onConfirm: (name: string) => void;
+  onConfirm: (entityId: string, name: string) => void;
   onDismiss: () => void;
   onExpire: () => void;
 }) {
@@ -82,9 +82,13 @@ export function Hud({
       {play.suggestion ? (
         <div className="pk-confirm" role="status">
           <p>
-            Did you mean <strong>{play.suggestion}</strong>?
+            Did you mean <strong>{play.suggestion.name}</strong>?
           </p>
-          <button type="button" className="pk-btn pk-btn-primary" onClick={() => onConfirm(play.suggestion ?? "")}>
+          <button
+            type="button"
+            className="pk-btn pk-btn-primary"
+            onClick={() => onConfirm(play.suggestion?.id ?? "", play.suggestion?.name ?? "")}
+          >
             Yes, that&apos;s it
           </button>
           <button type="button" className="pk-btn" onClick={onDismiss}>
@@ -95,7 +99,7 @@ export function Hud({
       {play.options.length > 0 ? (
         <div className="pk-chips" role="group" aria-label="Possible answers">
           {play.options.map((option) => (
-            <button key={option.id} type="button" className="pk-chip" onClick={() => onConfirm(option.name)}>
+            <button key={option.id} type="button" className="pk-chip" onClick={() => onConfirm(option.id, option.name)}>
               {option.name}
             </button>
           ))}

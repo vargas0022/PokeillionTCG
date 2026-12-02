@@ -108,8 +108,12 @@ button, input { font: inherit; }
 
 .pk-foot {
   padding: 18px 4px 8px;
-  color: #d5e4da;
+  color: #f4efe4;
   font-size: 0.82rem;
+}
+
+.pk-foot .pk-disclaimer {
+  color: #f4efe4;
 }
 
 .pk-foot a { color: #f2d48a; }

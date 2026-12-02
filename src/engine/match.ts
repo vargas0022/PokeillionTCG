@@ -195,7 +195,11 @@ export function matchAnswer(input: MatchInput): MatchResult {
   }
 
   const catalogHits = exactHits(variants, input.catalog);
-  if (catalogHits.length > 1) return { status: "ambiguous", retry: true, options: optionsOf(catalogHits) };
+  if (catalogHits.length > 1) {
+    const hit = catalogHits[0]!;
+    if (entityRetried(hit.id, input.attempts)) return { status: "duplicate", retry: true };
+    return { status: "invalid", retry: true, entityId: hit.id };
+  }
   if (catalogHits.length === 1) {
     const hit = catalogHits[0]!;
     if (entityRetried(hit.id, input.attempts)) return { status: "duplicate", retry: true };
@@ -218,7 +222,9 @@ export function matchAnswer(input: MatchInput): MatchResult {
   const secondaryPool = input.catalog.filter((entity) => entity.kind === input.kind && !answerIds.has(entity.id));
   const secondary = fuzzy(fuzzyQuery.length > 0 ? fuzzyQuery : base, secondaryPool);
   if (secondary.length > 1) {
-    return { status: "ambiguous", retry: true, options: optionsOf(secondary.map((row) => row.entity)) };
+    const hit = secondary[0]!.entity;
+    if (entityRetried(hit.id, input.attempts)) return { status: "duplicate", retry: true };
+    return { status: "invalid", retry: true, entityId: hit.id };
   }
   if (secondary.length === 1) {
     const hit = secondary[0]!.entity;

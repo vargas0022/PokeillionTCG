@@ -8,7 +8,8 @@ import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import type { ArtistEntity, CardNameEntity, CardRef, CompactCard, PokemonEntity, SetEntity, TrainerEntity } from "@/engine/catalog";
-import { normalize, stripMechanicSuffix } from "@/engine/normalize";
+import { normalize } from "@/engine/normalize";
+import { baseSpeciesKey, isJunkCardName } from "@/engine/species";
 
 const CUTOFF = "2026-12-02";
 const SOURCE_URL = "https://github.com/PokemonTCG/pokemon-tcg-data";
@@ -98,7 +99,7 @@ function mechanicsOf(subtypes: string[]): PokemonEntity["mechanics"] {
 function tokensOf(rules: string[] | undefined): string[] {
   const text = (rules ?? []).join(" ").toLowerCase();
   const tokens: string[] = [];
-  if (/\bdraw\b/.test(text)) tokens.push("draw");
+  if (/\bdraws?\b/.test(text)) tokens.push("draw");
   if (/search your deck/.test(text)) tokens.push("search");
   return tokens;
 }
@@ -175,7 +176,7 @@ function main(): void {
     const cards = readJson<RawCard[]>(path.join(cardDir, file));
     for (const card of cards) {
       const supertype = supertypeOf(card.supertype);
-      if (!supertype || !card.name || !card.id || cjk(card.name)) continue;
+      if (!supertype || !card.name || !card.id || cjk(card.name) || isJunkCardName(card.name)) continue;
       const hp = card.hp && /^\d+$/.test(card.hp) ? Number(card.hp) : null;
       held.push({
         id: card.id,
@@ -202,7 +203,7 @@ function main(): void {
     rawSets.filter((set) => ORIGINAL_SERIES.has(set.series) || ORIGINAL_EXTRA.has(set.id)).map((set) => set.id),
   );
 
-  const speciesKey = (name: string) => stripMechanicSuffix(normalize(name));
+  const speciesKey = (name: string) => baseSpeciesKey(name);
   const groups = new Map<string, Held[]>();
   for (const card of held) {
     if (card.supertype !== "pokemon") continue;

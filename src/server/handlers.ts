@@ -1,3 +1,4 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import {
   APP_NAME,
   CARD_ATTRIBUTION,
@@ -16,7 +17,17 @@ import { normalize } from "@/engine/normalize";
 import { shareText } from "@/engine/share";
 import { splashFor } from "@/engine/splash";
 import { badgeState } from "@/engine/streaks";
-import { asInt, asString, hasAppHeader, isResponse, isUuidV4, json, readJson } from "@/server/http";
+import {
+  asInt,
+  asString,
+  hasAppHeader,
+  isResponse,
+  isUuidV4,
+  json,
+  MAX_ANSWER_LENGTH,
+  MAX_REJECTED_ATTEMPTS,
+  readJson,
+} from "@/server/http";
 import { getRuntime } from "@/server/runtime";
 import type { GameStore, PromptRow } from "@/server/store";
 
@@ -91,7 +102,20 @@ function cardPayload(answer: StoredAnswer | undefined) {
   return { ...answer.card, attribution: CARD_ATTRIBUTION };
 }
 
-export async function handleConfig(req: Request): Promise<Response> {
+function guard(work: () => Promise<Response> | Response): Promise<Response> {
+  return Promise.resolve()
+    .then(work)
+    .catch(() => json({ error: "server error" }, 500));
+}
+
+function cronAuthorized(header: string | null, secret: string | undefined): boolean {
+  if (!secret) return false;
+  const expected = createHash("sha256").update(`Bearer ${secret}`, "utf8").digest();
+  const actual = createHash("sha256").update(header ?? "", "utf8").digest();
+  return timingSafeEqual(expected, actual);
+}
+
+async function rawConfig(req: Request): Promise<Response> {
   const opened = await open(req, "get", { day: "optional" });
   if (isResponse(opened)) return opened;
   return json({
@@ -103,7 +127,7 @@ export async function handleConfig(req: Request): Promise<Response> {
   });
 }
 
-export async function handleToday(req: Request): Promise<Response> {
+async function rawToday(req: Request): Promise<Response> {
   const opened = await open(req, "get", { day: "optional" });
   if (isResponse(opened)) return opened;
   const runtime = getRuntime();
@@ -128,7 +152,7 @@ export async function handleToday(req: Request): Promise<Response> {
   });
 }
 
-export async function handleStart(req: Request): Promise<Response> {
+async function rawStart(req: Request): Promise<Response> {
   const opened = await open(req, "post", { day: "required" });
   if (isResponse(opened)) return opened;
   const runtime = getRuntime();
@@ -181,7 +205,7 @@ export async function handleStart(req: Request): Promise<Response> {
   });
 }
 
-export async function handleAnswer(req: Request): Promise<Response> {
+async function rawAnswer(req: Request): Promise<Response> {
   const opened = await open(req, "post", { day: "required" });
   if (isResponse(opened)) return opened;
   const runtime = getRuntime();
@@ -198,7 +222,55 @@ export async function handleAnswer(req: Request): Promise<Response> {
   const now = runtime.now();
   const remain = remainingMs(row.startedAt, now);
   const raw = asString(opened.body?.answer) ?? "";
+  if (raw.length > MAX_ANSWER_LENGTH) return json({ error: "bad request" }, 400);
   const sure = opened.body?.sure === true;
+  const forcedId = asString(opened.body?.entityId);
+
+  if (sure && forcedId) {
+    const forced = answerEntity(prompt, forcedId);
+    const rejectedCount = (await opened.store.getAttempts(opened.player, opened.day, idx)).filter((attempt) => attempt.rejected).length;
+    if (!forced) {
+      if (rejectedCount < MAX_REJECTED_ATTEMPTS) {
+        await opened.store.addAttempt({
+          player: opened.player,
+          day: opened.day,
+          idx,
+          normalized: normalize(raw),
+          entityId: forcedId,
+          rejected: true,
+        });
+      }
+      return json({ status: "invalid", retry: true, remainingMs: remainingMs(row.startedAt, runtime.now()) });
+    }
+    const locked = await opened.store.lockPrompt({
+      player: opened.player,
+      day: opened.day,
+      idx,
+      now: runtime.now(),
+      status: "valid",
+      rawAnswer: raw,
+      entityId: forced.entityId,
+      points: forced.points,
+    });
+    if (!locked.ok) {
+      if (locked.reason !== "already") return json({ error: "not started" }, 400);
+      return json({ status: "already", retry: false, idx, result: resultOf(locked.row, day) });
+    }
+    if (locked.status === "timeout") {
+      return json({ status: "timeout", retry: false, points: 0, tier: "miss", pull: false });
+    }
+    const card = cardPayload(forced);
+    return json({
+      status: "valid",
+      retry: false,
+      points: forced.points,
+      tier: forced.tier,
+      pull: forced.pull,
+      groupName: forced.displayName,
+      splash: splashFor(forced.tier),
+      ...(card ? { card } : {}),
+    });
+  }
 
   if (remain === 0) {
     const locked = await opened.store.lockPrompt({
@@ -276,14 +348,16 @@ export async function handleAnswer(req: Request): Promise<Response> {
   }
 
   const entityId = matched.status === "invalid" ? matched.entityId : null;
-  await opened.store.addAttempt({
-    player: opened.player,
-    day: opened.day,
-    idx,
-    normalized: normalize(raw),
-    entityId,
-    rejected: true,
-  });
+  if (attempts.filter((attempt) => attempt.rejected).length < MAX_REJECTED_ATTEMPTS) {
+    await opened.store.addAttempt({
+      player: opened.player,
+      day: opened.day,
+      idx,
+      normalized: normalize(raw),
+      entityId,
+      rejected: true,
+    });
+  }
   const left = remainingMs(row.startedAt, runtime.now());
   switch (matched.status) {
     case "invalid":
@@ -295,7 +369,7 @@ export async function handleAnswer(req: Request): Promise<Response> {
     case "duplicate":
       return json({ status: "duplicate", retry: true, remainingMs: left });
     case "typo":
-      return json({ status: "typo", name: matched.name, retry: true, remainingMs: left });
+      return json({ status: "typo", name: matched.name, entityId: matched.entityId, retry: true, remainingMs: left });
     case "ambiguous":
       return json({ status: "ambiguous", options: matched.options, retry: true, remainingMs: left });
     default:
@@ -303,7 +377,7 @@ export async function handleAnswer(req: Request): Promise<Response> {
   }
 }
 
-export async function handleSummary(req: Request): Promise<Response> {
+async function rawSummary(req: Request): Promise<Response> {
   const opened = await open(req, "get", { day: "optional" });
   if (isResponse(opened)) return opened;
   const runtime = getRuntime();
@@ -338,7 +412,7 @@ export async function handleSummary(req: Request): Promise<Response> {
   });
 }
 
-export async function handleAnswers(req: Request): Promise<Response> {
+async function rawAnswers(req: Request): Promise<Response> {
   const opened = await open(req, "get", { day: "optional" });
   if (isResponse(opened)) return opened;
   const runtime = getRuntime();
@@ -386,10 +460,10 @@ export async function handleAnswers(req: Request): Promise<Response> {
   });
 }
 
-export async function handleCron(req: Request): Promise<Response> {
+async function rawCron(req: Request): Promise<Response> {
   const secret = process.env.CRON_SECRET;
-  const header = req.headers.get("authorization") ?? "";
-  if (!secret || header !== `Bearer ${secret}`) return json({ error: "unauthorized" }, 401);
+  const header = req.headers.get("authorization");
+  if (!cronAuthorized(header, secret)) return json({ error: "unauthorized" }, 401);
   const runtime = getRuntime();
   const stamp = dayStamp(runtime.now(), runtime.launchDate);
   if (!stamp) return json({ error: "not started" }, 400);
@@ -411,7 +485,7 @@ export async function handleCron(req: Request): Promise<Response> {
       ensured.push(day);
       continue;
     }
-    const generated = runtime.generateDay?.(day, date) ?? null;
+    const generated = (await runtime.generateDay?.(day, date)) ?? null;
     if (generated) {
       await runtime.store.insertDay(generated);
       ensured.push(day);
@@ -420,6 +494,38 @@ export async function handleCron(req: Request): Promise<Response> {
   return json({ ok: true, finalized, ensured });
 }
 
-export function handleNotFound(): Response {
+function rawNotFound(): Response {
   return json({ error: "not found" }, 404);
+}
+
+export function handleConfig(req: Request): Promise<Response> {
+  return guard(() => rawConfig(req));
+}
+
+export function handleToday(req: Request): Promise<Response> {
+  return guard(() => rawToday(req));
+}
+
+export function handleStart(req: Request): Promise<Response> {
+  return guard(() => rawStart(req));
+}
+
+export function handleAnswer(req: Request): Promise<Response> {
+  return guard(() => rawAnswer(req));
+}
+
+export function handleSummary(req: Request): Promise<Response> {
+  return guard(() => rawSummary(req));
+}
+
+export function handleAnswers(req: Request): Promise<Response> {
+  return guard(() => rawAnswers(req));
+}
+
+export function handleCron(req: Request): Promise<Response> {
+  return guard(() => rawCron(req));
+}
+
+export function handleNotFound(): Promise<Response> {
+  return guard(() => rawNotFound());
 }

@@ -29,6 +29,7 @@ export type AnswerResponse = {
   retry?: boolean;
   remainingMs?: number;
   name?: string;
+  entityId?: string;
   options?: { id: string; name: string }[];
   points?: number;
   tier?: Tier;

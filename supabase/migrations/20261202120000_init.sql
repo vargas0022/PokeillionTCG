@@ -27,6 +27,7 @@ create table public.days (
   created_at timestamptz not null default now(),
   rarity_frozen boolean not null default true,
   finalized boolean not null default false,
+  reviewed boolean not null default true,
   constraint days_day_positive check (day > 0)
 );
 
@@ -235,8 +236,101 @@ begin
 end;
 $$;
 
-revoke all on function public.lock_prompt_and_maybe_finish(uuid, integer, smallint, text, text, text, smallint, timestamptz, integer) from public;
+create or replace function public.finalize_day_picks(p_day integer)
+returns integer
+language plpgsql
+security invoker
+set search_path = public
+as $$
+declare
+  v_count integer := 0;
+begin
+  if not exists (select 1 from public.days where day = p_day and finalized = false) then
+    return 0;
+  end if;
+
+  insert into public.answer_pick_counts (prompt_fingerprint, entity_id, picks, days_seen)
+  select dp.prompt_fingerprint, rp.entity_id, count(*)::integer, 1
+  from public.run_prompts rp
+  join public.day_prompts dp on dp.day = rp.day and dp.idx = rp.idx
+  where rp.day = p_day and rp.status = 'valid' and rp.entity_id is not null
+  group by dp.prompt_fingerprint, rp.entity_id
+  on conflict (prompt_fingerprint, entity_id)
+  do update set
+    picks = public.answer_pick_counts.picks + excluded.picks,
+    days_seen = public.answer_pick_counts.days_seen + 1;
+
+  get diagnostics v_count = row_count;
+
+  update public.days set finalized = true where day = p_day and finalized = false;
+  return v_count;
+end;
+$$;
+
+create or replace function public.insert_day_bundle(p_payload jsonb)
+returns void
+language plpgsql
+security invoker
+set search_path = public
+as $$
+declare
+  v_day integer := (p_payload->>'day')::integer;
+begin
+  if exists (select 1 from public.days where day = v_day) then
+    return;
+  end if;
+
+  insert into public.days (day, date, label, rarity_frozen, finalized, reviewed)
+  values (
+    v_day,
+    (p_payload->>'date')::date,
+    p_payload->>'label',
+    true,
+    false,
+    coalesce((p_payload->>'reviewed')::boolean, true)
+  );
+
+  insert into public.day_prompts (day, idx, text, kind, noun, group_by, time_s, template_id, prompt_fingerprint)
+  select
+    v_day,
+    (prompt->>'idx')::smallint,
+    prompt->>'text',
+    prompt->>'kind',
+    prompt->>'noun',
+    prompt->>'groupBy',
+    coalesce((prompt->>'time')::smallint, 20),
+    prompt->>'templateId',
+    prompt->>'fingerprint'
+  from jsonb_array_elements(p_payload->'prompts') prompt;
+
+  insert into public.day_answer_values (
+    day, idx, entity_id, display_name, points, tier, pull, weight, representative_card, aliases
+  )
+  select
+    v_day,
+    (prompt->>'idx')::smallint,
+    answer->>'entityId',
+    answer->>'displayName',
+    (answer->>'points')::smallint,
+    answer->>'tier',
+    coalesce((answer->>'pull')::boolean, false),
+    (answer->>'weight')::numeric,
+    answer->'card',
+    coalesce(
+      (select array_agg(value) from jsonb_array_elements_text(coalesce(answer->'aliases', '[]'::jsonb)) value),
+      '{}'::text[]
+    )
+  from jsonb_array_elements(p_payload->'prompts') prompt
+  cross join lateral jsonb_array_elements(coalesce(prompt->'answers', '[]'::jsonb)) answer;
+end;
+$$;
+
+revoke all on function public.lock_prompt_and_maybe_finish(uuid, integer, smallint, text, text, text, smallint, timestamptz, integer) from public, anon, authenticated;
+revoke all on function public.finalize_day_picks(integer) from public, anon, authenticated;
+revoke all on function public.insert_day_bundle(jsonb) from public, anon, authenticated;
 grant execute on function public.lock_prompt_and_maybe_finish(uuid, integer, smallint, text, text, text, smallint, timestamptz, integer) to service_role;
+grant execute on function public.finalize_day_picks(integer) to service_role;
+grant execute on function public.insert_day_bundle(jsonb) to service_role;
 
 alter table public.players enable row level security;
 alter table public.days enable row level security;

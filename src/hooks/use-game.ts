@@ -15,7 +15,7 @@ export type PlayView = {
   remainingMs: number;
   anchor: number;
   note: string | null;
-  suggestion: string | null;
+  suggestion: { id: string; name: string } | null;
   options: { id: string; name: string }[];
   busy: boolean;
 };
@@ -51,6 +51,8 @@ export function useGame() {
   const [error, setError] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement | null>(null);
   const busyRef = useRef(false);
+  const playLock = useRef(false);
+  const advanceLock = useRef(false);
   const dayRef = useRef(0);
   const resultsRef = useRef<LockedResult[]>([]);
 
@@ -138,13 +140,16 @@ export function useGame() {
   }, [boot]);
 
   const playToday = useCallback(async () => {
-    if (!today) return;
+    if (!today || playLock.current) return;
+    playLock.current = true;
     setError(null);
     try {
       await beginPrompt(resultsRef.current.length, resultsRef.current, today.day);
     } catch (err) {
       setError(err instanceof Error ? err.message : "The table is quiet. Check your connection and try again.");
       setPhase("error");
+    } finally {
+      playLock.current = false;
     }
   }, [beginPrompt, today]);
 
@@ -175,7 +180,7 @@ export function useGame() {
   }, []);
 
   const submit = useCallback(
-    async (answer: string, sure = false) => {
+    async (answer: string, sure = false, entityId?: string) => {
       if (!play || busyRef.current) return;
       busyRef.current = true;
       setPlay((current) => (current ? { ...current, busy: true } : current));
@@ -186,6 +191,7 @@ export function useGame() {
           answer,
           final: true,
           sure,
+          ...(entityId ? { entityId } : {}),
         });
         if (response.status === "valid" || response.status === "timeout") {
           showLocked(response, play.idx);
@@ -219,7 +225,10 @@ export function useGame() {
                 remainingMs: response.remainingMs ?? current.remainingMs,
                 anchor: performance.now(),
                 note,
-                suggestion: response.status === "typo" ? (response.name ?? null) : null,
+                suggestion:
+                  response.status === "typo" && response.entityId && response.name
+                    ? { id: response.entityId, name: response.name }
+                    : null,
                 options: response.status === "ambiguous" ? (response.options ?? []) : [],
               }
             : current,
@@ -255,7 +264,8 @@ export function useGame() {
   }, []);
 
   const advance = useCallback(async () => {
-    if (!reveal || !today) return;
+    if (!reveal || !today || advanceLock.current) return;
+    advanceLock.current = true;
     try {
       if (reveal.idx >= 6) {
         await loadSummary();
@@ -265,6 +275,8 @@ export function useGame() {
     } catch (err) {
       setError(err instanceof Error ? err.message : "The table is quiet. Check your connection and try again.");
       setPhase("error");
+    } finally {
+      advanceLock.current = false;
     }
   }, [beginPrompt, loadSummary, reveal, today]);
 

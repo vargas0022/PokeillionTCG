@@ -260,19 +260,6 @@
     }
   },
   {
-    "id": "pokemon-lightning-stage2",
-    "text": "Name a Lightning-type Stage 2 Pokémon",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "open",
-    "ease": "normal",
-    "params": {
-      "type": "Lightning",
-      "stage": "stage2"
-    }
-  },
-  {
     "id": "pokemon-lightning-ex",
     "text": "Name a Lightning-type Pokémon that has an ex card",
     "kind": "pokemon",
@@ -494,19 +481,6 @@
     }
   },
   {
-    "id": "pokemon-darkness-stage2",
-    "text": "Name a Darkness-type Stage 2 Pokémon",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "open",
-    "ease": "normal",
-    "params": {
-      "type": "Darkness",
-      "stage": "stage2"
-    }
-  },
-  {
     "id": "pokemon-darkness-ex",
     "text": "Name a Darkness-type Pokémon that has an ex card",
     "kind": "pokemon",
@@ -533,19 +507,6 @@
     }
   },
   {
-    "id": "pokemon-darkness-original",
-    "text": "Name a Darkness-type Pokémon from the original Wizards era",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "classic",
-    "ease": "normal",
-    "params": {
-      "type": "Darkness",
-      "era": "wizards"
-    }
-  },
-  {
     "id": "pokemon-metal-basic",
     "text": "Name a Metal-type Basic Pokémon",
     "kind": "pokemon",
@@ -569,19 +530,6 @@
     "params": {
       "type": "Metal",
       "stage": "stage1"
-    }
-  },
-  {
-    "id": "pokemon-metal-stage2",
-    "text": "Name a Metal-type Stage 2 Pokémon",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "open",
-    "ease": "normal",
-    "params": {
-      "type": "Metal",
-      "stage": "stage2"
     }
   },
   {
@@ -715,19 +663,6 @@
     }
   },
   {
-    "id": "pokemon-dragon-stage2",
-    "text": "Name a Dragon-type Stage 2 Pokémon",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "open",
-    "ease": "normal",
-    "params": {
-      "type": "Dragon",
-      "stage": "stage2"
-    }
-  },
-  {
     "id": "pokemon-dragon-ex",
     "text": "Name a Dragon-type Pokémon that has an ex card",
     "kind": "pokemon",
@@ -764,19 +699,6 @@
     "params": {
       "type": "Fairy",
       "stage": "basic"
-    }
-  },
-  {
-    "id": "pokemon-fairy-stage1",
-    "text": "Name a Fairy-type Stage 1 Pokémon",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "open",
-    "ease": "normal",
-    "params": {
-      "type": "Fairy",
-      "stage": "stage1"
     }
   },
   {

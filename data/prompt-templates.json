@@ -1,0 +1,1180 @@
+[
+  {
+    "id": "pokemon-grass-basic",
+    "text": "Name a Grass-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Grass",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-grass-stage1",
+    "text": "Name a Grass-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Grass",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-grass-stage2",
+    "text": "Name a Grass-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "type": "Grass",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-grass-ex",
+    "text": "Name a Grass-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "type": "Grass",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-grass-retreat3",
+    "text": "Name a Grass-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Grass",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-grass-original",
+    "text": "Name a Grass-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "easy",
+    "params": {
+      "type": "Grass",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-fire-basic",
+    "text": "Name a Fire-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fire",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-fire-stage1",
+    "text": "Name a Fire-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fire",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-fire-stage2",
+    "text": "Name a Fire-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "type": "Fire",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-fire-ex",
+    "text": "Name a Fire-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "type": "Fire",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-fire-retreat3",
+    "text": "Name a Fire-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fire",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-fire-original",
+    "text": "Name a Fire-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "easy",
+    "params": {
+      "type": "Fire",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-water-basic",
+    "text": "Name a Water-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Water",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-water-stage1",
+    "text": "Name a Water-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Water",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-water-stage2",
+    "text": "Name a Water-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "type": "Water",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-water-ex",
+    "text": "Name a Water-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "type": "Water",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-water-retreat3",
+    "text": "Name a Water-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Water",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-water-original",
+    "text": "Name a Water-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "easy",
+    "params": {
+      "type": "Water",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-lightning-basic",
+    "text": "Name a Lightning-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Lightning",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-lightning-stage1",
+    "text": "Name a Lightning-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Lightning",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-lightning-ex",
+    "text": "Name a Lightning-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Lightning",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-lightning-retreat3",
+    "text": "Name a Lightning-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Lightning",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-lightning-original",
+    "text": "Name a Lightning-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "normal",
+    "params": {
+      "type": "Lightning",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-psychic-basic",
+    "text": "Name a Psychic-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-psychic-stage1",
+    "text": "Name a Psychic-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-psychic-stage2",
+    "text": "Name a Psychic-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-psychic-ex",
+    "text": "Name a Psychic-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-psychic-retreat3",
+    "text": "Name a Psychic-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-psychic-original",
+    "text": "Name a Psychic-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "normal",
+    "params": {
+      "type": "Psychic",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-fighting-basic",
+    "text": "Name a Fighting-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-fighting-stage1",
+    "text": "Name a Fighting-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-fighting-stage2",
+    "text": "Name a Fighting-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-fighting-ex",
+    "text": "Name a Fighting-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-fighting-retreat3",
+    "text": "Name a Fighting-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-fighting-original",
+    "text": "Name a Fighting-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "normal",
+    "params": {
+      "type": "Fighting",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-darkness-basic",
+    "text": "Name a Darkness-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Darkness",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-darkness-stage1",
+    "text": "Name a Darkness-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Darkness",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-darkness-ex",
+    "text": "Name a Darkness-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Darkness",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-darkness-retreat3",
+    "text": "Name a Darkness-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Darkness",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-metal-basic",
+    "text": "Name a Metal-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Metal",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-metal-stage1",
+    "text": "Name a Metal-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Metal",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-metal-ex",
+    "text": "Name a Metal-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Metal",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-metal-retreat3",
+    "text": "Name a Metal-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Metal",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-colorless-basic",
+    "text": "Name a Colorless-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Colorless",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-colorless-stage1",
+    "text": "Name a Colorless-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Colorless",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-colorless-stage2",
+    "text": "Name a Colorless-type Stage 2 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Colorless",
+      "stage": "stage2"
+    }
+  },
+  {
+    "id": "pokemon-colorless-ex",
+    "text": "Name a Colorless-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Colorless",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-colorless-retreat3",
+    "text": "Name a Colorless-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Colorless",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-colorless-original",
+    "text": "Name a Colorless-type Pokémon from the original Wizards era",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "classic",
+    "ease": "easy",
+    "params": {
+      "type": "Colorless",
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "pokemon-dragon-basic",
+    "text": "Name a Dragon-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Dragon",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-dragon-stage1",
+    "text": "Name a Dragon-type Stage 1 Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Dragon",
+      "stage": "stage1"
+    }
+  },
+  {
+    "id": "pokemon-dragon-ex",
+    "text": "Name a Dragon-type Pokémon that has an ex card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "type": "Dragon",
+      "mechanic": "ex"
+    }
+  },
+  {
+    "id": "pokemon-dragon-retreat3",
+    "text": "Name a Dragon-type Pokémon with retreat cost 3 or more",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Dragon",
+      "retreat": 3
+    }
+  },
+  {
+    "id": "pokemon-fairy-basic",
+    "text": "Name a Fairy-type Basic Pokémon",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "type": "Fairy",
+      "stage": "basic"
+    }
+  },
+  {
+    "id": "pokemon-vmax",
+    "text": "Name a Pokémon that has a VMAX card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "mechanic": "vmax"
+    }
+  },
+  {
+    "id": "pokemon-vstar",
+    "text": "Name a Pokémon that has a VSTAR card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "mechanic": "vstar"
+    }
+  },
+  {
+    "id": "pokemon-hp-250",
+    "text": "Name a Pokémon with 250 or more HP on a card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "hp": 250
+    }
+  },
+  {
+    "id": "pokemon-hp-280",
+    "text": "Name a Pokémon with 280 or more HP on a card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "hp": 280
+    }
+  },
+  {
+    "id": "pokemon-hp-300",
+    "text": "Name a Pokémon with 300 or more HP on a card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "hp": 300
+    }
+  },
+  {
+    "id": "pokemon-hp-320",
+    "text": "Name a Pokémon with 320 or more HP on a card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "hp": 320
+    }
+  },
+  {
+    "id": "pokemon-basic-to-stage2",
+    "text": "Name a Basic Pokémon that evolves into a Stage 2",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "line": "basic-stage2"
+    }
+  },
+  {
+    "id": "pokemon-kanto-v",
+    "text": "Name a Pokémon with a National Dex number under 151 that has a V or VMAX card",
+    "kind": "pokemon",
+    "noun": "Pokémon",
+    "groupBy": "pokemon",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "dex": 151,
+      "mechanic": "v"
+    }
+  },
+  {
+    "id": "set-sv",
+    "text": "Name a Scarlet & Violet era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "series": "Scarlet & Violet"
+    }
+  },
+  {
+    "id": "set-swsh",
+    "text": "Name a Sword & Shield era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "series": "Sword & Shield"
+    }
+  },
+  {
+    "id": "set-sm",
+    "text": "Name a Sun & Moon era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "series": "Sun & Moon"
+    }
+  },
+  {
+    "id": "set-xy",
+    "text": "Name an XY era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "series": "XY"
+    }
+  },
+  {
+    "id": "set-bw",
+    "text": "Name a Black & White era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "series": "Black & White"
+    }
+  },
+  {
+    "id": "set-mega",
+    "text": "Name a Mega Evolution era set",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "series": "Mega Evolution"
+    }
+  },
+  {
+    "id": "set-year-2019",
+    "text": "Name a set released in 2019",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "year": 2019
+    }
+  },
+  {
+    "id": "set-year-2021",
+    "text": "Name a set released in 2021",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "year": 2021
+    }
+  },
+  {
+    "id": "set-year-2022",
+    "text": "Name a set released in 2022",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "year": 2022
+    }
+  },
+  {
+    "id": "set-year-2023",
+    "text": "Name a set released in 2023",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "year": 2023
+    }
+  },
+  {
+    "id": "set-wizards",
+    "text": "Name a set from the original Wizards era",
+    "kind": "set",
+    "noun": "set",
+    "groupBy": "set",
+    "era": "classic",
+    "ease": "easy",
+    "params": {
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "artist-min-30",
+    "text": "Name an artist who illustrated at least 30 cards",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "min": 30
+    }
+  },
+  {
+    "id": "artist-min-50",
+    "text": "Name an artist who illustrated at least 50 cards",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "min": 50
+    }
+  },
+  {
+    "id": "artist-min-80",
+    "text": "Name an artist who illustrated at least 80 cards",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "min": 80
+    }
+  },
+  {
+    "id": "artist-wizards",
+    "text": "Name an artist who illustrated a card in the original Wizards era",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "classic",
+    "ease": "normal",
+    "params": {
+      "era": "wizards"
+    }
+  },
+  {
+    "id": "artist-set-swsh7",
+    "text": "Name an artist who illustrated a card from Evolving Skies",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "swsh7"
+    }
+  },
+  {
+    "id": "artist-set-swsh12pt5",
+    "text": "Name an artist who illustrated a card from Crown Zenith",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "swsh12pt5"
+    }
+  },
+  {
+    "id": "artist-set-sv3pt5",
+    "text": "Name an artist who illustrated a card from 151",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "sv3pt5"
+    }
+  },
+  {
+    "id": "artist-set-swsh9",
+    "text": "Name an artist who illustrated a card from Brilliant Stars",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "swsh9"
+    }
+  },
+  {
+    "id": "artist-set-sv4pt5",
+    "text": "Name an artist who illustrated a card from Paldean Fates",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "sv4pt5"
+    }
+  },
+  {
+    "id": "artist-set-sv1",
+    "text": "Name an artist who illustrated a card from Scarlet & Violet",
+    "kind": "artist",
+    "noun": "artist",
+    "groupBy": "artist",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "setId": "sv1"
+    }
+  },
+  {
+    "id": "trainer-draw",
+    "text": "Name a Supporter that draws cards",
+    "kind": "trainer",
+    "noun": "Supporter",
+    "groupBy": "trainer",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "effect": "draw"
+    }
+  },
+  {
+    "id": "trainer-stadium",
+    "text": "Name a Stadium card",
+    "kind": "trainer",
+    "noun": "Stadium",
+    "groupBy": "trainer",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "subtype": "Stadium"
+    }
+  },
+  {
+    "id": "trainer-search-item",
+    "text": "Name an Item that searches your deck",
+    "kind": "trainer",
+    "noun": "Item",
+    "groupBy": "trainer",
+    "era": "open",
+    "ease": "easy",
+    "params": {
+      "effect": "search"
+    }
+  },
+  {
+    "id": "trainer-item-swsh",
+    "text": "Name an Item card from Sword & Shield",
+    "kind": "trainer",
+    "noun": "Item",
+    "groupBy": "trainer",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "subtype": "Item",
+      "series": "Sword & Shield"
+    }
+  },
+  {
+    "id": "trainer-supporter-swsh",
+    "text": "Name a Supporter from Sword & Shield",
+    "kind": "trainer",
+    "noun": "Supporter",
+    "groupBy": "trainer",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "subtype": "Supporter",
+      "series": "Sword & Shield"
+    }
+  },
+  {
+    "id": "trainer-item-sv",
+    "text": "Name an Item card from Scarlet & Violet",
+    "kind": "trainer",
+    "noun": "Item",
+    "groupBy": "trainer",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "subtype": "Item",
+      "series": "Scarlet & Violet"
+    }
+  },
+  {
+    "id": "trainer-supporter-sv",
+    "text": "Name a Supporter from Scarlet & Violet",
+    "kind": "trainer",
+    "noun": "Supporter",
+    "groupBy": "trainer",
+    "era": "modern",
+    "ease": "normal",
+    "params": {
+      "subtype": "Supporter",
+      "series": "Scarlet & Violet"
+    }
+  },
+  {
+    "id": "trainer-item-sm",
+    "text": "Name an Item card from Sun & Moon",
+    "kind": "trainer",
+    "noun": "Item",
+    "groupBy": "trainer",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "subtype": "Item",
+      "series": "Sun & Moon"
+    }
+  },
+  {
+    "id": "trainer-supporter-sm",
+    "text": "Name a Supporter from Sun & Moon",
+    "kind": "trainer",
+    "noun": "Supporter",
+    "groupBy": "trainer",
+    "era": "open",
+    "ease": "normal",
+    "params": {
+      "subtype": "Supporter",
+      "series": "Sun & Moon"
+    }
+  },
+  {
+    "id": "card-ex-sv",
+    "text": "Name a Pokémon ex card from Scarlet & Violet",
+    "kind": "card",
+    "noun": "Pokémon",
+    "groupBy": "card-name",
+    "era": "modern",
+    "ease": "easy",
+    "params": {
+      "mechanic": "ex",
+      "series": "Scarlet & Violet"
+    }
+  }
+]

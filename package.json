@@ -1,0 +1,39 @@
+{
+  "name": "pokeilliontcg",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PokeillionTCG, a daily Pokemon TCG trivia game.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "refresh-catalog": "tsx scripts/refresh-catalog.ts",
+    "preview-priors": "tsx scripts/preview-priors.ts",
+    "materialize-days": "tsx scripts/materialize-days.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.86.0",
+    "next": "^15.5.29",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "server-only": "0.0.1"
+  },
+  "overrides": {
+    "sharp": ">=0.35.5",
+    "postcss": ">=8.5.23"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "22.19.1",
+    "@types/pg": "^8.15.6",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "embedded-postgres": "^18.1.0-beta.16",
+    "pg": "^8.16.3",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3",
+    "vitest": "3.2.4"
+  }
+}

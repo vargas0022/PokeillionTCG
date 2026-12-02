@@ -1,0 +1,13 @@
+{
+  "snapshotVersion": 1,
+  "source": "https://github.com/PokemonTCG/pokemon-tcg-data",
+  "sourceCommit": "90f27d0e14cefe48ccb2b8922a7a356b2fcf0072",
+  "fetchedAt": "2026-12-02",
+  "cutoffDate": "2026-12-02",
+  "cardCount": 20773,
+  "setCount": 177,
+  "pokemonCount": 1122,
+  "trainerCount": 1384,
+  "artistCount": 406,
+  "cardNameCount": 1011
+}

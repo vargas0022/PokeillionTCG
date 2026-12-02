@@ -1,0 +1,23 @@
+{
+  "overrides": [
+    { "kind": "set", "name": "Base", "aliases": ["base", "base set", "base set 1", "bs"] },
+    { "kind": "set", "name": "Jungle", "aliases": ["jungle", "ju"] },
+    { "kind": "set", "name": "Fossil", "aliases": ["fossil", "fo"] },
+    { "kind": "set", "name": "Base Set 2", "aliases": ["base set 2", "b2"] },
+    { "kind": "set", "name": "Team Rocket", "aliases": ["team rocket", "rocket", "tr"] },
+    { "kind": "set", "name": "151", "aliases": ["151", "pokemon 151", "sv 151"] },
+    { "kind": "set", "name": "Evolving Skies", "aliases": ["evolving skies"] },
+    { "kind": "set", "name": "Brilliant Stars", "aliases": ["brilliant stars"] },
+    { "kind": "set", "name": "Crown Zenith", "aliases": ["crown zenith"] },
+    { "kind": "set", "name": "Paldean Fates", "aliases": ["paldean fates"] },
+    { "kind": "trainer", "name": "Professor's Research", "aliases": ["professor research", "professors research", "professor's research"] },
+    { "kind": "trainer", "name": "Boss's Orders", "aliases": ["boss orders", "bosses orders", "boss's orders"] },
+    { "kind": "trainer", "name": "Professor Oak", "aliases": ["professor oak", "oak"] },
+    { "kind": "trainer", "name": "Bill", "aliases": ["bill"] },
+    { "kind": "trainer", "name": "Ultra Ball", "aliases": ["ultra ball"] },
+    { "kind": "trainer", "name": "Nest Ball", "aliases": ["nest ball"] },
+    { "kind": "trainer", "name": "Rare Candy", "aliases": ["rare candy"] },
+    { "kind": "artist", "name": "Mitsuhiro Arita", "aliases": ["arita", "mitsuhiro arita"] },
+    { "kind": "artist", "name": "Ken Sugimori", "aliases": ["sugimori", "ken sugimori"] }
+  ]
+}

@@ -68,65 +68,65 @@
       },
       {
         "idx": 3,
-        "text": "Name a Pokémon with a National Dex number under 151 that has a V or VMAX card",
+        "text": "Name a Fighting-type Stage 2 Pokémon",
         "kind": "pokemon",
-        "n": 39,
+        "n": 16,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
-          "ir": 13,
-          "sir": 2,
-          "pull": 0
+          "common": 1,
+          "uncommon": 3,
+          "rare": 2,
+          "rr": 9,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
         },
         "top": [
-          "Pikachu (rare 12)",
-          "Charizard (rare 12)",
-          "Eevee (rare 13)"
+          "Machamp (common 5)",
+          "Golem (uncommon 8)",
+          "Nidoking (uncommon 10)"
         ]
       },
       {
         "idx": 4,
-        "text": "Name a Supporter from Sun & Moon",
-        "kind": "trainer",
-        "n": 105,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 2,
-          "rr": 3,
-          "ir": 28,
-          "sir": 71,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
           "pull": 0
         },
         "top": [
-          "Judge (uncommon 8)",
-          "Lillie (rare 12)",
-          "Cynthia (rare 15)"
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
         ]
       },
       {
         "idx": 5,
-        "text": "Name a set released in 2019",
+        "text": "Name a set released in 2022",
         "kind": "set",
-        "n": 9,
+        "n": 10,
         "tiers": {
           "miss": 0,
           "common": 1,
-          "uncommon": 5,
-          "rare": 2,
+          "uncommon": 3,
+          "rare": 5,
           "rr": 0,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "SWSH Black Star Promos (common 5)",
-          "Cosmic Eclipse (uncommon 8)",
-          "Unified Minds (uncommon 9)"
+          "Brilliant Stars (common 5)",
+          "Lost Origin (uncommon 8)",
+          "Astral Radiance (uncommon 10)"
         ]
       },
       {
@@ -181,15 +181,15 @@
         "idx": 1,
         "text": "Name a Fire-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 37,
+        "n": 33,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 2,
-          "rr": 6,
-          "ir": 22,
-          "sir": 2,
+          "rr": 7,
+          "ir": 19,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -221,86 +221,86 @@
       },
       {
         "idx": 3,
-        "text": "Name a Scarlet & Violet era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an XY era set",
-        "kind": "set",
-        "n": 16,
+        "text": "Name an artist who illustrated at least 50 cards",
+        "kind": "artist",
+        "n": 85,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 13,
-          "rr": 1,
+          "rare": 4,
+          "rr": 10,
+          "ir": 32,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an Item that searches your deck",
+        "kind": "trainer",
+        "n": 92,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 0,
+          "rare": 2,
+          "rr": 2,
+          "ir": 19,
+          "sir": 67,
+          "pull": 0
+        },
+        "top": [
+          "Poké Ball (common 5)",
+          "Ultra Ball (common 7)",
+          "Nest Ball (rare 12)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Brilliant Stars",
+        "kind": "artist",
+        "n": 93,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 4,
+          "rr": 8,
+          "ir": 30,
+          "sir": 48,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Kagemaru Himeno (rare 12)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a set released in 2021",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 3,
+          "rare": 2,
+          "rr": 2,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "XY Black Star Promos (uncommon 8)",
-          "BREAKthrough (rare 12)",
-          "Primal Clash (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an Item card from Sword & Shield",
-        "kind": "trainer",
-        "n": 103,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 0,
-          "rr": 7,
-          "ir": 7,
-          "sir": 85,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an artist who illustrated a card from Crown Zenith",
-        "kind": "artist",
-        "n": 83,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 13,
-          "ir": 22,
-          "sir": 42,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 13)"
+          "Evolving Skies (common 5)",
+          "Fusion Strike (uncommon 8)",
+          "Chilling Reign (uncommon 10)"
         ]
       }
     ]
@@ -332,27 +332,48 @@
       },
       {
         "idx": 1,
-        "text": "Name a Pokémon that has a VMAX card",
+        "text": "Name a Pokémon with a National Dex number under 151 that has a V or VMAX card",
         "kind": "pokemon",
-        "n": 82,
+        "n": 39,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 0,
           "rare": 12,
-          "rr": 7,
-          "ir": 11,
-          "sir": 51,
-          "pull": 1
+          "rr": 12,
+          "ir": 13,
+          "sir": 2,
+          "pull": 0
         },
         "top": [
           "Pikachu (rare 12)",
           "Charizard (rare 12)",
-          "Eevee (rare 13)"
+          "Mewtwo (rare 13)"
         ]
       },
       {
         "idx": 2,
+        "text": "Name a Scarlet & Violet era set",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 3,
         "text": "Name a Sword & Shield era set",
         "kind": "set",
         "n": 25,
@@ -373,49 +394,7 @@
         ]
       },
       {
-        "idx": 3,
-        "text": "Name a set released in 2023",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 6,
-          "rare": 0,
-          "rr": 2,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
         "idx": 4,
-        "text": "Name an Item that searches your deck",
-        "kind": "trainer",
-        "n": 92,
-        "tiers": {
-          "miss": 0,
-          "common": 2,
-          "uncommon": 0,
-          "rare": 2,
-          "rr": 2,
-          "ir": 19,
-          "sir": 67,
-          "pull": 0
-        },
-        "top": [
-          "Poké Ball (common 5)",
-          "Ultra Ball (common 7)",
-          "Nest Ball (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
         "text": "Name an artist who illustrated at least 30 cards",
         "kind": "artist",
         "n": 122,
@@ -436,24 +415,45 @@
         ]
       },
       {
-        "idx": 6,
-        "text": "Name an artist who illustrated a card from Evolving Skies",
+        "idx": 5,
+        "text": "Name an artist who illustrated at least 50 cards",
         "kind": "artist",
-        "n": 82,
+        "n": 85,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 5,
-          "rr": 13,
-          "ir": 24,
-          "sir": 38,
+          "rare": 4,
+          "rr": 10,
+          "ir": 32,
+          "sir": 37,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 13)"
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Supporter from Sun & Moon",
+        "kind": "trainer",
+        "n": 105,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 2,
+          "rr": 3,
+          "ir": 28,
+          "sir": 71,
+          "pull": 0
+        },
+        "top": [
+          "Judge (uncommon 8)",
+          "Lillie (rare 12)",
+          "Cynthia (rare 15)"
         ]
       }
     ]
@@ -485,23 +485,23 @@
       },
       {
         "idx": 1,
-        "text": "Name an Item card from Scarlet & Violet",
-        "kind": "trainer",
-        "n": 85,
+        "text": "Name a Mega Evolution era set",
+        "kind": "set",
+        "n": 9,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 0,
-          "rr": 8,
-          "ir": 10,
-          "sir": 63,
-          "pull": 0
+          "common": 2,
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
         },
         "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
+          "Mega Evolution (common 5)",
+          "Phantasmal Flames (common 7)",
+          "Ascended Heroes (uncommon 8)"
         ]
       },
       {
@@ -527,44 +527,44 @@
       },
       {
         "idx": 3,
-        "text": "Name a Sun & Moon era set",
-        "kind": "set",
-        "n": 18,
+        "text": "Name an artist who illustrated a card from Brilliant Stars",
+        "kind": "artist",
+        "n": 93,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 0,
-          "rare": 17,
+          "uncommon": 2,
+          "rare": 4,
+          "rr": 8,
+          "ir": 30,
+          "sir": 48,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Kagemaru Himeno (rare 12)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a Black & White era set",
+        "kind": "set",
+        "n": 13,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 5,
+          "rare": 7,
           "rr": 0,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Cosmic Eclipse (rare 12)",
-          "Unified Minds (rare 12)",
-          "SM Black Star Promos (rare 12)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card from Paldean Fates",
-        "kind": "artist",
-        "n": 92,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 9,
-          "ir": 25,
-          "sir": 51,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 13)"
+          "Boundaries Crossed (uncommon 8)",
+          "Legendary Treasures (uncommon 9)",
+          "Plasma Storm (uncommon 10)"
         ]
       },
       {
@@ -640,16 +640,16 @@
         "idx": 1,
         "text": "Name a Grass-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 45,
+        "n": 41,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 2,
           "rare": 5,
-          "rr": 8,
-          "ir": 29,
+          "rr": 7,
+          "ir": 27,
           "sir": 0,
-          "pull": 1
+          "pull": 0
         },
         "top": [
           "Exeggutor (uncommon 8)",
@@ -659,38 +659,17 @@
       },
       {
         "idx": 2,
-        "text": "Name a Supporter that draws cards",
+        "text": "Name an Item card from Scarlet & Violet",
         "kind": "trainer",
-        "n": 185,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 2,
-          "rr": 3,
-          "ir": 19,
-          "sir": 159,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name an Item card from Sword & Shield",
-        "kind": "trainer",
-        "n": 103,
+        "n": 85,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 0,
-          "rr": 7,
-          "ir": 7,
-          "sir": 85,
+          "rr": 8,
+          "ir": 10,
+          "sir": 63,
           "pull": 0
         },
         "top": [
@@ -700,76 +679,7 @@
         ]
       },
       {
-        "idx": 4,
-        "text": "Name an artist who illustrated at least 30 cards",
-        "kind": "artist",
-        "n": 122,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 9,
-          "ir": 30,
-          "sir": 77,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name a set released in 2022",
-        "kind": "set",
-        "n": 10,
-        "tiers": {
-          "miss": 0,
-          "common": 1,
-          "uncommon": 3,
-          "rare": 5,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Brilliant Stars (common 5)",
-          "Lost Origin (uncommon 8)",
-          "Astral Radiance (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an XY era set",
-        "kind": "set",
-        "n": 16,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 13,
-          "rr": 1,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "XY Black Star Promos (uncommon 8)",
-          "BREAKthrough (rare 12)",
-          "Primal Clash (rare 12)"
-        ]
-      }
-    ]
-  },
-  {
-    "day": 6,
-    "date": "2026-12-07",
-    "prompts": [
-      {
-        "idx": 0,
+        "idx": 3,
         "text": "Name a set from the original Wizards era",
         "kind": "set",
         "n": 18,
@@ -790,49 +700,76 @@
         ]
       },
       {
-        "idx": 1,
-        "text": "Name a Pokémon ex card from Scarlet & Violet",
-        "kind": "card",
-        "n": 195,
+        "idx": 4,
+        "text": "Name a set released in 2022",
+        "kind": "set",
+        "n": 10,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 7,
-          "ir": 15,
-          "sir": 170,
-          "pull": 0
+          "common": 1,
+          "uncommon": 3,
+          "rare": 5,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
         },
         "top": [
-          "Pikachu ex (rare 12)",
-          "Mew ex (rare 14)",
-          "Charizard ex (rare 15)"
+          "Brilliant Stars (common 5)",
+          "Lost Origin (uncommon 8)",
+          "Astral Radiance (uncommon 10)"
         ]
       },
       {
-        "idx": 2,
-        "text": "Name a Pokémon with 280 or more HP on a card",
-        "kind": "pokemon",
-        "n": 174,
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Paldean Fates",
+        "kind": "artist",
+        "n": 92,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 0,
-          "rare": 1,
-          "rr": 19,
-          "ir": 24,
-          "sir": 130,
-          "pull": 0
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 9,
+          "ir": 25,
+          "sir": 51,
+          "pull": 1
         },
         "top": [
-          "Pikachu (rare 12)",
-          "Charizard (rr 16)",
-          "Eevee (rr 16)"
+          "5ban Graphics (uncommon 8)",
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 13)"
         ]
       },
       {
-        "idx": 3,
+        "idx": 6,
+        "text": "Name a Supporter that draws cards",
+        "kind": "trainer",
+        "n": 185,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 2,
+          "rr": 3,
+          "ir": 19,
+          "sir": 159,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 6,
+    "date": "2026-12-07",
+    "prompts": [
+      {
+        "idx": 0,
         "text": "Name a Colorless-type Pokémon from the original Wizards era",
         "kind": "pokemon",
         "n": 45,
@@ -853,28 +790,112 @@
         ]
       },
       {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card from Evolving Skies",
-        "kind": "artist",
+        "idx": 1,
+        "text": "Name a Pokémon that has a VMAX card",
+        "kind": "pokemon",
         "n": 82,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 13,
-          "ir": 24,
-          "sir": 38,
+          "uncommon": 0,
+          "rare": 12,
+          "rr": 7,
+          "ir": 11,
+          "sir": 51,
           "pull": 1
         },
         "top": [
-          "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 13)"
+          "Pikachu (rare 12)",
+          "Charizard (rare 12)",
+          "Eevee (rare 13)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name an Item card from Sword & Shield",
+        "kind": "trainer",
+        "n": 103,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 7,
+          "ir": 7,
+          "sir": 85,
+          "pull": 0
+        },
+        "top": [
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name a Sun & Moon era set",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 17,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Cosmic Eclipse (rare 12)",
+          "Unified Minds (rare 12)",
+          "SM Black Star Promos (rare 12)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
+          "pull": 0
+        },
+        "top": [
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
         ]
       },
       {
         "idx": 5,
+        "text": "Name a Mega Evolution era set",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Mega Evolution (common 5)",
+          "Phantasmal Flames (common 7)",
+          "Ascended Heroes (uncommon 8)"
+        ]
+      },
+      {
+        "idx": 6,
         "text": "Name a Stadium card",
         "kind": "trainer",
         "n": 209,
@@ -892,27 +913,6 @@
           "Champions Festival (rr 16)",
           "Forest of Vitality (ir 20)",
           "Jamming Tower (ir 20)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an artist who illustrated at least 50 cards",
-        "kind": "artist",
-        "n": 85,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 10,
-          "ir": 32,
-          "sir": 37,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
         ]
       }
     ]
@@ -944,44 +944,44 @@
       },
       {
         "idx": 1,
-        "text": "Name a Mega Evolution era set",
-        "kind": "set",
-        "n": 9,
+        "text": "Name a Water-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 44,
         "tiers": {
           "miss": 0,
-          "common": 2,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 0,
-          "ir": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 3,
+          "rr": 7,
+          "ir": 29,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Mega Evolution (common 5)",
-          "Phantasmal Flames (common 7)",
-          "Ascended Heroes (uncommon 8)"
+          "Lapras (uncommon 8)",
+          "Gyarados (uncommon 9)",
+          "Blastoise (uncommon 10)"
         ]
       },
       {
         "idx": 2,
-        "text": "Name a Pokémon with 250 or more HP on a card",
-        "kind": "pokemon",
-        "n": 268,
+        "text": "Name an Item that searches your deck",
+        "kind": "trainer",
+        "n": 92,
         "tiers": {
           "miss": 0,
-          "common": 0,
+          "common": 2,
           "uncommon": 0,
-          "rare": 0,
-          "rr": 21,
-          "ir": 17,
-          "sir": 229,
-          "pull": 1
+          "rare": 2,
+          "rr": 2,
+          "ir": 19,
+          "sir": 67,
+          "pull": 0
         },
         "top": [
-          "Pikachu (rr 16)",
-          "Charizard (rr 16)",
-          "Eevee (rr 16)"
+          "Poké Ball (common 5)",
+          "Ultra Ball (common 7)",
+          "Nest Ball (rare 12)"
         ]
       },
       {
@@ -1007,48 +1007,6 @@
       },
       {
         "idx": 4,
-        "text": "Name an artist who illustrated a card from Brilliant Stars",
-        "kind": "artist",
-        "n": 93,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 4,
-          "rr": 8,
-          "ir": 30,
-          "sir": 48,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Kagemaru Himeno (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an Item card from Sword & Shield",
-        "kind": "trainer",
-        "n": 103,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 0,
-          "rr": 7,
-          "ir": 7,
-          "sir": 85,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 6,
         "text": "Name an artist who illustrated a card in the original Wizards era",
         "kind": "artist",
         "n": 66,
@@ -1066,6 +1024,48 @@
           "Ken Sugimori (uncommon 8)",
           "Mitsuhiro Arita (uncommon 9)",
           "Kagemaru Himeno (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "kind": "artist",
+        "n": 80,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 3,
+          "rr": 16,
+          "ir": 22,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 14)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a set released in 2022",
+        "kind": "set",
+        "n": 10,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 3,
+          "rare": 5,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Brilliant Stars (common 5)",
+          "Lost Origin (uncommon 8)",
+          "Astral Radiance (uncommon 10)"
         ]
       }
     ]
@@ -1099,15 +1099,15 @@
         "idx": 1,
         "text": "Name a Water-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 49,
+        "n": 44,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 3,
           "rr": 7,
-          "ir": 30,
-          "sir": 4,
+          "ir": 29,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -1118,23 +1118,23 @@
       },
       {
         "idx": 2,
-        "text": "Name a Sword & Shield era set",
+        "text": "Name a Scarlet & Violet era set",
         "kind": "set",
-        "n": 25,
+        "n": 18,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 3,
-          "rare": 10,
-          "rr": 6,
-          "ir": 6,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
           "sir": 0,
-          "pull": 0
+          "pull": 1
         },
         "top": [
-          "Evolving Skies (uncommon 8)",
-          "Brilliant Stars (uncommon 10)",
-          "Crown Zenith (uncommon 11)"
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
         ]
       },
       {
@@ -1181,44 +1181,44 @@
       },
       {
         "idx": 5,
-        "text": "Name a Supporter that draws cards",
+        "text": "Name an Item card from Sword & Shield",
         "kind": "trainer",
-        "n": 185,
+        "n": 103,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 2,
-          "rare": 2,
-          "rr": 3,
-          "ir": 19,
-          "sir": 159,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 7,
+          "ir": 7,
+          "sir": 85,
           "pull": 0
         },
         "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       },
       {
         "idx": 6,
-        "text": "Name a Pokémon ex card from Scarlet & Violet",
-        "kind": "card",
-        "n": 195,
+        "text": "Name an Item card from Sun & Moon",
+        "kind": "trainer",
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 7,
-          "ir": 15,
-          "sir": 170,
+          "uncommon": 4,
+          "rare": 1,
+          "rr": 6,
+          "ir": 9,
+          "sir": 60,
           "pull": 0
         },
         "top": [
-          "Pikachu ex (rare 12)",
-          "Mew ex (rare 14)",
-          "Charizard ex (rare 15)"
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       }
     ]
@@ -1292,23 +1292,23 @@
       },
       {
         "idx": 3,
-        "text": "Name a set from the original Wizards era",
-        "kind": "set",
-        "n": 18,
+        "text": "Name a Supporter that draws cards",
+        "kind": "trainer",
+        "n": 185,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 5,
-          "rare": 7,
-          "rr": 4,
-          "ir": 1,
-          "sir": 0,
-          "pull": 1
+          "uncommon": 2,
+          "rare": 2,
+          "rr": 3,
+          "ir": 19,
+          "sir": 159,
+          "pull": 0
         },
         "top": [
-          "Base Set 2 (uncommon 8)",
-          "Base (uncommon 9)",
-          "Team Rocket (uncommon 10)"
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
         ]
       },
       {
@@ -1334,23 +1334,23 @@
       },
       {
         "idx": 5,
-        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "text": "Name an artist who illustrated a card from 151",
         "kind": "artist",
-        "n": 80,
+        "n": 102,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
           "rare": 3,
-          "rr": 16,
-          "ir": 22,
-          "sir": 37,
+          "rr": 12,
+          "ir": 26,
+          "sir": 59,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 14)"
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 14)"
         ]
       },
       {
@@ -1403,23 +1403,23 @@
       },
       {
         "idx": 1,
-        "text": "Name a Scarlet & Violet era set",
+        "text": "Name a Sword & Shield era set",
         "kind": "set",
-        "n": 18,
+        "n": 25,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
+          "uncommon": 3,
+          "rare": 10,
+          "rr": 6,
+          "ir": 6,
           "sir": 0,
-          "pull": 1
+          "pull": 0
         },
         "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
+          "Evolving Skies (uncommon 8)",
+          "Brilliant Stars (uncommon 10)",
+          "Crown Zenith (uncommon 11)"
         ]
       },
       {
@@ -1445,27 +1445,48 @@
       },
       {
         "idx": 3,
-        "text": "Name an artist who illustrated at least 30 cards",
-        "kind": "artist",
-        "n": 122,
+        "text": "Name a set released in 2021",
+        "kind": "set",
+        "n": 9,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 9,
-          "ir": 30,
-          "sir": 77,
+          "common": 1,
+          "uncommon": 3,
+          "rare": 2,
+          "rr": 2,
+          "ir": 0,
+          "sir": 0,
           "pull": 1
         },
         "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
+          "Evolving Skies (common 5)",
+          "Fusion Strike (uncommon 8)",
+          "Chilling Reign (uncommon 10)"
         ]
       },
       {
         "idx": 4,
+        "text": "Name a Supporter from Scarlet & Violet",
+        "kind": "trainer",
+        "n": 94,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 1,
+          "rr": 1,
+          "ir": 58,
+          "sir": 32,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
+        ]
+      },
+      {
+        "idx": 5,
         "text": "Name an artist who illustrated a card from 151",
         "kind": "artist",
         "n": 102,
@@ -1486,7 +1507,34 @@
         ]
       },
       {
-        "idx": 5,
+        "idx": 6,
+        "text": "Name an artist who illustrated at least 30 cards",
+        "kind": "artist",
+        "n": 122,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 9,
+          "ir": 30,
+          "sir": 77,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 11,
+    "date": "2026-12-12",
+    "prompts": [
+      {
+        "idx": 0,
         "text": "Name a set from the original Wizards era",
         "kind": "set",
         "n": 18,
@@ -1507,7 +1555,355 @@
         ]
       },
       {
+        "idx": 1,
+        "text": "Name a Pokémon with a National Dex number under 151 that has a V or VMAX card",
+        "kind": "pokemon",
+        "n": 39,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 12,
+          "rr": 12,
+          "ir": 13,
+          "sir": 2,
+          "pull": 0
+        },
+        "top": [
+          "Pikachu (rare 12)",
+          "Charizard (rare 12)",
+          "Mewtwo (rare 13)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name a Grass-type Stage 2 Pokémon",
+        "kind": "pokemon",
+        "n": 25,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 2,
+          "rare": 3,
+          "rr": 18,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Venusaur (common 5)",
+          "Beedrill (uncommon 8)",
+          "Vileplume (uncommon 11)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
+          "pull": 0
+        },
+        "top": [
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a set released in 2019",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 5,
+          "rare": 2,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "SWSH Black Star Promos (common 5)",
+          "Cosmic Eclipse (uncommon 8)",
+          "Unified Minds (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "kind": "artist",
+        "n": 80,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 3,
+          "rr": 16,
+          "ir": 22,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 14)"
+        ]
+      },
+      {
         "idx": 6,
+        "text": "Name an Item card from Sword & Shield",
+        "kind": "trainer",
+        "n": 103,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 7,
+          "ir": 7,
+          "sir": 85,
+          "pull": 0
+        },
+        "top": [
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 12,
+    "date": "2026-12-13",
+    "prompts": [
+      {
+        "idx": 0,
+        "text": "Name a Water-type Pokémon from the original Wizards era",
+        "kind": "pokemon",
+        "n": 49,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 5,
+          "rr": 24,
+          "ir": 19,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Lapras (rare 12)",
+          "Gyarados (rare 13)",
+          "Blastoise (rare 14)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Fire-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 33,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 2,
+          "rr": 7,
+          "ir": 19,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Charizard (uncommon 8)",
+          "Ninetales (uncommon 9)",
+          "Arcanine (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name a Scarlet & Violet era set",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name a Mega Evolution era set",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Mega Evolution (common 5)",
+          "Phantasmal Flames (common 7)",
+          "Ascended Heroes (uncommon 8)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an artist who illustrated a card from Brilliant Stars",
+        "kind": "artist",
+        "n": 93,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 4,
+          "rr": 8,
+          "ir": 30,
+          "sir": 48,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Kagemaru Himeno (rare 12)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an Item card from Scarlet & Violet",
+        "kind": "trainer",
+        "n": 85,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 8,
+          "ir": 10,
+          "sir": 63,
+          "pull": 0
+        },
+        "top": [
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Supporter from Sun & Moon",
+        "kind": "trainer",
+        "n": 105,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 2,
+          "rr": 3,
+          "ir": 28,
+          "sir": 71,
+          "pull": 0
+        },
+        "top": [
+          "Judge (uncommon 8)",
+          "Lillie (rare 12)",
+          "Cynthia (rare 15)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 13,
+    "date": "2026-12-14",
+    "prompts": [
+      {
+        "idx": 0,
+        "text": "Name a Colorless-type Pokémon from the original Wizards era",
+        "kind": "pokemon",
+        "n": 45,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 3,
+          "rare": 1,
+          "rr": 21,
+          "ir": 18,
+          "sir": 1,
+          "pull": 1
+        },
+        "top": [
+          "Eevee (uncommon 8)",
+          "Meowth (uncommon 10)",
+          "Snorlax (uncommon 11)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Grass-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 41,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 7,
+          "ir": 27,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Exeggutor (uncommon 8)",
+          "Venusaur (uncommon 11)",
+          "Beedrill (rare 12)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name an Item that searches your deck",
+        "kind": "trainer",
+        "n": 92,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 0,
+          "rare": 2,
+          "rr": 2,
+          "ir": 19,
+          "sir": 67,
+          "pull": 0
+        },
+        "top": [
+          "Poké Ball (common 5)",
+          "Ultra Ball (common 7)",
+          "Nest Ball (rare 12)"
+        ]
+      },
+      {
+        "idx": 3,
         "text": "Name a Supporter that draws cards",
         "kind": "trainer",
         "n": 185,
@@ -1526,12 +1922,75 @@
           "Judge (uncommon 11)",
           "Iono (rare 12)"
         ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
+          "pull": 0
+        },
+        "top": [
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Crown Zenith",
+        "kind": "artist",
+        "n": 83,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 13,
+          "ir": 22,
+          "sir": 42,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 13)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Scarlet & Violet era set",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
+        ]
       }
     ]
   },
   {
-    "day": 11,
-    "date": "2026-12-12",
+    "day": 14,
+    "date": "2026-12-15",
     "prompts": [
       {
         "idx": 0,
@@ -1572,95 +2031,11 @@
         "top": [
           "Pikachu (rare 12)",
           "Charizard (rare 12)",
-          "Eevee (rare 13)"
+          "Mewtwo (rare 13)"
         ]
       },
       {
         "idx": 2,
-        "text": "Name a Mega Evolution era set",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 2,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Mega Evolution (common 5)",
-          "Phantasmal Flames (common 7)",
-          "Ascended Heroes (uncommon 8)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name an artist who illustrated a card from Brilliant Stars",
-        "kind": "artist",
-        "n": 93,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 4,
-          "rr": 8,
-          "ir": 30,
-          "sir": 48,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Kagemaru Himeno (rare 12)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an Item that searches your deck",
-        "kind": "trainer",
-        "n": 92,
-        "tiers": {
-          "miss": 0,
-          "common": 2,
-          "uncommon": 0,
-          "rare": 2,
-          "rr": 2,
-          "ir": 19,
-          "sir": 67,
-          "pull": 0
-        },
-        "top": [
-          "Poké Ball (common 5)",
-          "Ultra Ball (common 7)",
-          "Nest Ball (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated at least 80 cards",
-        "kind": "artist",
-        "n": 55,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 10,
-          "ir": 34,
-          "sir": 3,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Mitsuhiro Arita (rare 12)"
-        ]
-      },
-      {
-        "idx": 6,
         "text": "Name a Sword & Shield era set",
         "kind": "set",
         "n": 25,
@@ -1679,228 +2054,6 @@
           "Brilliant Stars (uncommon 10)",
           "Crown Zenith (uncommon 11)"
         ]
-      }
-    ]
-  },
-  {
-    "day": 12,
-    "date": "2026-12-13",
-    "prompts": [
-      {
-        "idx": 0,
-        "text": "Name a Water-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 49,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 5,
-          "rr": 24,
-          "ir": 19,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Lapras (rare 12)",
-          "Gyarados (rare 13)",
-          "Blastoise (rare 14)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Water-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 49,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 3,
-          "rr": 7,
-          "ir": 30,
-          "sir": 4,
-          "pull": 1
-        },
-        "top": [
-          "Lapras (uncommon 8)",
-          "Gyarados (uncommon 9)",
-          "Blastoise (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Scarlet & Violet era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name a set released in 2019",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 1,
-          "uncommon": 5,
-          "rare": 2,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "SWSH Black Star Promos (common 5)",
-          "Cosmic Eclipse (uncommon 8)",
-          "Unified Minds (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an Item card from Scarlet & Violet",
-        "kind": "trainer",
-        "n": 85,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 0,
-          "rr": 8,
-          "ir": 10,
-          "sir": 63,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name a Supporter from Sun & Moon",
-        "kind": "trainer",
-        "n": 105,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 2,
-          "rr": 3,
-          "ir": 28,
-          "sir": 71,
-          "pull": 0
-        },
-        "top": [
-          "Judge (uncommon 8)",
-          "Lillie (rare 12)",
-          "Cynthia (rare 15)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an artist who illustrated a card from Brilliant Stars",
-        "kind": "artist",
-        "n": 93,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 4,
-          "rr": 8,
-          "ir": 30,
-          "sir": 48,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Kagemaru Himeno (rare 12)"
-        ]
-      }
-    ]
-  },
-  {
-    "day": 13,
-    "date": "2026-12-14",
-    "prompts": [
-      {
-        "idx": 0,
-        "text": "Name a Fire-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 20,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 6,
-          "rare": 4,
-          "rr": 8,
-          "ir": 1,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Charizard (uncommon 8)",
-          "Ninetales (uncommon 9)",
-          "Vulpix (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Fire-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 37,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 2,
-          "rr": 6,
-          "ir": 22,
-          "sir": 2,
-          "pull": 1
-        },
-        "top": [
-          "Charizard (uncommon 8)",
-          "Ninetales (uncommon 9)",
-          "Arcanine (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Pokémon ex card from Scarlet & Violet",
-        "kind": "card",
-        "n": 195,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 7,
-          "ir": 15,
-          "sir": 170,
-          "pull": 0
-        },
-        "top": [
-          "Pikachu ex (rare 12)",
-          "Mew ex (rare 14)",
-          "Charizard ex (rare 15)"
-        ]
       },
       {
         "idx": 3,
@@ -1925,59 +2078,17 @@
       },
       {
         "idx": 4,
-        "text": "Name a Sun & Moon era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 17,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Cosmic Eclipse (rare 12)",
-          "Unified Minds (rare 12)",
-          "SM Black Star Promos (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name a Scarlet & Violet era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an Item card from Scarlet & Violet",
+        "text": "Name an Item card from Sun & Moon",
         "kind": "trainer",
-        "n": 85,
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
-          "rare": 0,
-          "rr": 8,
-          "ir": 10,
-          "sir": 63,
+          "rare": 1,
+          "rr": 6,
+          "ir": 9,
+          "sir": 60,
           "pull": 0
         },
         "top": [
@@ -1985,120 +2096,30 @@
           "Rare Candy (uncommon 9)",
           "Poké Ball (uncommon 10)"
         ]
-      }
-    ]
-  },
-  {
-    "day": 14,
-    "date": "2026-12-15",
-    "prompts": [
+      },
       {
-        "idx": 0,
-        "text": "Name a Water-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 49,
+        "idx": 5,
+        "text": "Name a Stadium card",
+        "kind": "trainer",
+        "n": 209,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 5,
-          "rr": 24,
-          "ir": 19,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Lapras (rare 12)",
-          "Gyarados (rare 13)",
-          "Blastoise (rare 14)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Grass-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 45,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 8,
-          "ir": 29,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Exeggutor (uncommon 8)",
-          "Venusaur (uncommon 11)",
-          "Beedrill (rare 12)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Mega Evolution era set",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 2,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Mega Evolution (common 5)",
-          "Phantasmal Flames (common 7)",
-          "Ascended Heroes (uncommon 8)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name a Supporter from Sword & Shield",
-        "kind": "trainer",
-        "n": 112,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 1,
-          "rr": 3,
-          "ir": 38,
-          "sir": 68,
+          "rare": 0,
+          "rr": 1,
+          "ir": 31,
+          "sir": 177,
           "pull": 0
         },
         "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Marnie (rare 12)"
+          "Champions Festival (rr 16)",
+          "Forest of Vitality (ir 20)",
+          "Jamming Tower (ir 20)"
         ]
       },
       {
-        "idx": 4,
-        "text": "Name a set released in 2023",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 6,
-          "rare": 0,
-          "rr": 2,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 5,
+        "idx": 6,
         "text": "Name an artist who illustrated at least 80 cards",
         "kind": "artist",
         "n": 55,
@@ -2116,27 +2137,6 @@
           "5ban Graphics (uncommon 8)",
           "Ken Sugimori (uncommon 11)",
           "Mitsuhiro Arita (rare 12)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an artist who illustrated a card from Paldean Fates",
-        "kind": "artist",
-        "n": 92,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 9,
-          "ir": 25,
-          "sir": 51,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 13)"
         ]
       }
     ]
@@ -2170,15 +2170,15 @@
         "idx": 1,
         "text": "Name a Fire-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 37,
+        "n": 33,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 2,
-          "rr": 6,
-          "ir": 22,
-          "sir": 2,
+          "rr": 7,
+          "ir": 19,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -2231,27 +2231,6 @@
       },
       {
         "idx": 4,
-        "text": "Name a Sun & Moon era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 17,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Cosmic Eclipse (rare 12)",
-          "Unified Minds (rare 12)",
-          "SM Black Star Promos (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
         "text": "Name an artist who illustrated a card from 151",
         "kind": "artist",
         "n": 102,
@@ -2272,24 +2251,45 @@
         ]
       },
       {
-        "idx": 6,
-        "text": "Name a Supporter from Sword & Shield",
-        "kind": "trainer",
-        "n": 112,
+        "idx": 5,
+        "text": "Name a Scarlet & Violet era set",
+        "kind": "set",
+        "n": 18,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 2,
-          "rare": 1,
-          "rr": 3,
-          "ir": 38,
-          "sir": 68,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
           "pull": 0
         },
         "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Marnie (rare 12)"
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
         ]
       }
     ]
@@ -2300,23 +2300,176 @@
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Colorless-type Pokémon from the original Wizards era",
+        "text": "Name a Water-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 45,
+        "n": 49,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 3,
-          "rare": 1,
-          "rr": 21,
-          "ir": 18,
-          "sir": 1,
+          "uncommon": 0,
+          "rare": 5,
+          "rr": 24,
+          "ir": 19,
+          "sir": 0,
           "pull": 1
         },
         "top": [
-          "Eevee (uncommon 8)",
-          "Meowth (uncommon 10)",
-          "Snorlax (uncommon 11)"
+          "Lapras (rare 12)",
+          "Gyarados (rare 13)",
+          "Blastoise (rare 14)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Water-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 44,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 3,
+          "rr": 7,
+          "ir": 29,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Lapras (uncommon 8)",
+          "Gyarados (uncommon 9)",
+          "Blastoise (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name an Item card from Scarlet & Violet",
+        "kind": "trainer",
+        "n": 85,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 8,
+          "ir": 10,
+          "sir": 63,
+          "pull": 0
+        },
+        "top": [
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name an Item that searches your deck",
+        "kind": "trainer",
+        "n": 92,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 0,
+          "rare": 2,
+          "rr": 2,
+          "ir": 19,
+          "sir": 67,
+          "pull": 0
+        },
+        "top": [
+          "Poké Ball (common 5)",
+          "Ultra Ball (common 7)",
+          "Nest Ball (rare 12)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a Black & White era set",
+        "kind": "set",
+        "n": 13,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 5,
+          "rare": 7,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Boundaries Crossed (uncommon 8)",
+          "Legendary Treasures (uncommon 9)",
+          "Plasma Storm (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated at least 30 cards",
+        "kind": "artist",
+        "n": 122,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 9,
+          "ir": 30,
+          "sir": 77,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "kind": "artist",
+        "n": 80,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 3,
+          "rr": 16,
+          "ir": 22,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 14)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 17,
+    "date": "2026-12-18",
+    "prompts": [
+      {
+        "idx": 0,
+        "text": "Name a Fire-type Pokémon from the original Wizards era",
+        "kind": "pokemon",
+        "n": 20,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 6,
+          "rare": 4,
+          "rr": 8,
+          "ir": 1,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Charizard (uncommon 8)",
+          "Ninetales (uncommon 9)",
+          "Vulpix (uncommon 9)"
         ]
       },
       {
@@ -2363,93 +2516,246 @@
       },
       {
         "idx": 3,
-        "text": "Name a Black & White era set",
-        "kind": "set",
-        "n": 13,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 5,
-          "rare": 7,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Boundaries Crossed (uncommon 8)",
-          "Legendary Treasures (uncommon 9)",
-          "Plasma Storm (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "text": "Name an artist who illustrated a card from Evolving Skies",
         "kind": "artist",
-        "n": 80,
+        "n": 82,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 3,
-          "rr": 16,
-          "ir": 22,
-          "sir": 37,
+          "rare": 5,
+          "rr": 13,
+          "ir": 24,
+          "sir": 38,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 14)"
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 13)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an Item card from Sword & Shield",
+        "kind": "trainer",
+        "n": 103,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 7,
+          "ir": 7,
+          "sir": 85,
+          "pull": 0
+        },
+        "top": [
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       },
       {
         "idx": 5,
-        "text": "Name an XY era set",
-        "kind": "set",
-        "n": 16,
+        "text": "Name a Supporter from Sword & Shield",
+        "kind": "trainer",
+        "n": 112,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 13,
-          "rr": 1,
+          "uncommon": 2,
+          "rare": 1,
+          "rr": 3,
+          "ir": 38,
+          "sir": 68,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Marnie (rare 12)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a set released in 2023",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 6,
+          "rare": 0,
+          "rr": 2,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "XY Black Star Promos (uncommon 8)",
-          "BREAKthrough (rare 12)",
-          "Primal Clash (rare 12)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an Item that searches your deck",
-        "kind": "trainer",
-        "n": 92,
-        "tiers": {
-          "miss": 0,
-          "common": 2,
-          "uncommon": 0,
-          "rare": 2,
-          "rr": 2,
-          "ir": 19,
-          "sir": 67,
-          "pull": 0
-        },
-        "top": [
-          "Poké Ball (common 5)",
-          "Ultra Ball (common 7)",
-          "Nest Ball (rare 12)"
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
         ]
       }
     ]
   },
   {
-    "day": 17,
-    "date": "2026-12-18",
+    "day": 18,
+    "date": "2026-12-19",
+    "prompts": [
+      {
+        "idx": 0,
+        "text": "Name a set from the original Wizards era",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 5,
+          "rare": 7,
+          "rr": 4,
+          "ir": 1,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Base Set 2 (uncommon 8)",
+          "Base (uncommon 9)",
+          "Team Rocket (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Grass-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 41,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 7,
+          "ir": 27,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Exeggutor (uncommon 8)",
+          "Venusaur (uncommon 11)",
+          "Beedrill (rare 12)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name a Pokémon with 250 or more HP on a card",
+        "kind": "pokemon",
+        "n": 268,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 0,
+          "rr": 21,
+          "ir": 17,
+          "sir": 229,
+          "pull": 1
+        },
+        "top": [
+          "Pikachu (rr 16)",
+          "Charizard (rr 16)",
+          "Mewtwo (rr 16)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name an artist who illustrated at least 30 cards",
+        "kind": "artist",
+        "n": 122,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 9,
+          "ir": 30,
+          "sir": 77,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a set released in 2021",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 3,
+          "rare": 2,
+          "rr": 2,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Evolving Skies (common 5)",
+          "Fusion Strike (uncommon 8)",
+          "Chilling Reign (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated at least 80 cards",
+        "kind": "artist",
+        "n": 55,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 10,
+          "ir": 34,
+          "sir": 3,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Mitsuhiro Arita (rare 12)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Supporter from Scarlet & Violet",
+        "kind": "trainer",
+        "n": 94,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 1,
+          "rr": 1,
+          "ir": 58,
+          "sir": 32,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 19,
+    "date": "2026-12-20",
     "prompts": [
       {
         "idx": 0,
@@ -2490,160 +2796,7 @@
         "top": [
           "Pikachu (rare 12)",
           "Charizard (rare 12)",
-          "Eevee (rare 13)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Supporter that draws cards",
-        "kind": "trainer",
-        "n": 185,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 2,
-          "rr": 3,
-          "ir": 19,
-          "sir": 159,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name a Supporter from Sword & Shield",
-        "kind": "trainer",
-        "n": 112,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 1,
-          "rr": 3,
-          "ir": 38,
-          "sir": 68,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Marnie (rare 12)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card in the original Wizards era",
-        "kind": "artist",
-        "n": 66,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 4,
-          "rr": 8,
-          "ir": 4,
-          "sir": 46,
-          "pull": 0
-        },
-        "top": [
-          "Ken Sugimori (uncommon 8)",
-          "Mitsuhiro Arita (uncommon 9)",
-          "Kagemaru Himeno (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated a card from Evolving Skies",
-        "kind": "artist",
-        "n": 82,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 5,
-          "rr": 13,
-          "ir": 24,
-          "sir": 38,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 13)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name a set from the original Wizards era",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 5,
-          "rare": 7,
-          "rr": 4,
-          "ir": 1,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Base Set 2 (uncommon 8)",
-          "Base (uncommon 9)",
-          "Team Rocket (uncommon 10)"
-        ]
-      }
-    ]
-  },
-  {
-    "day": 18,
-    "date": "2026-12-19",
-    "prompts": [
-      {
-        "idx": 0,
-        "text": "Name a Fire-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 20,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 6,
-          "rare": 4,
-          "rr": 8,
-          "ir": 1,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Charizard (uncommon 8)",
-          "Ninetales (uncommon 9)",
-          "Vulpix (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Water-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 49,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 3,
-          "rr": 7,
-          "ir": 30,
-          "sir": 4,
-          "pull": 1
-        },
-        "top": [
-          "Lapras (uncommon 8)",
-          "Gyarados (uncommon 9)",
-          "Blastoise (uncommon 10)"
+          "Mewtwo (rare 13)"
         ]
       },
       {
@@ -2669,23 +2822,23 @@
       },
       {
         "idx": 3,
-        "text": "Name an artist who illustrated at least 80 cards",
+        "text": "Name an artist who illustrated a card from Crown Zenith",
         "kind": "artist",
-        "n": 55,
+        "n": 83,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 10,
-          "ir": 34,
-          "sir": 3,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 13,
+          "ir": 22,
+          "sir": 42,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Mitsuhiro Arita (rare 12)"
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 13)"
         ]
       },
       {
@@ -2707,159 +2860,6 @@
           "Professor's Research (uncommon 8)",
           "Judge (uncommon 11)",
           "Iono (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an Item card from Sun & Moon",
-        "kind": "trainer",
-        "n": 80,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 1,
-          "rr": 6,
-          "ir": 9,
-          "sir": 60,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an artist who illustrated at least 30 cards",
-        "kind": "artist",
-        "n": 122,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 9,
-          "ir": 30,
-          "sir": 77,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
-        ]
-      }
-    ]
-  },
-  {
-    "day": 19,
-    "date": "2026-12-20",
-    "prompts": [
-      {
-        "idx": 0,
-        "text": "Name a Colorless-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 45,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 3,
-          "rare": 1,
-          "rr": 21,
-          "ir": 18,
-          "sir": 1,
-          "pull": 1
-        },
-        "top": [
-          "Eevee (uncommon 8)",
-          "Meowth (uncommon 10)",
-          "Snorlax (uncommon 11)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Grass-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 45,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 8,
-          "ir": 29,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Exeggutor (uncommon 8)",
-          "Venusaur (uncommon 11)",
-          "Beedrill (rare 12)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name an artist who illustrated at least 50 cards",
-        "kind": "artist",
-        "n": 85,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 10,
-          "ir": 32,
-          "sir": 37,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name a Supporter from Scarlet & Violet",
-        "kind": "trainer",
-        "n": 94,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 1,
-          "rr": 1,
-          "ir": 58,
-          "sir": 32,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an XY era set",
-        "kind": "set",
-        "n": 16,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 13,
-          "rr": 1,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "XY Black Star Promos (uncommon 8)",
-          "BREAKthrough (rare 12)",
-          "Primal Clash (rare 12)"
         ]
       },
       {
@@ -2912,39 +2912,39 @@
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Grass-type Pokémon from the original Wizards era",
+        "text": "Name a Colorless-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 46,
+        "n": 45,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 26,
-          "ir": 16,
-          "sir": 0,
+          "uncommon": 3,
+          "rare": 1,
+          "rr": 21,
+          "ir": 18,
+          "sir": 1,
           "pull": 1
         },
         "top": [
-          "Exeggutor (rare 12)",
-          "Venusaur (rare 14)",
-          "Bulbasaur (rare 15)"
+          "Eevee (uncommon 8)",
+          "Meowth (uncommon 10)",
+          "Snorlax (uncommon 11)"
         ]
       },
       {
         "idx": 1,
-        "text": "Name a Pokémon with a National Dex number under 151 that has a V or VMAX card",
+        "text": "Name a Pokémon that has a VMAX card",
         "kind": "pokemon",
-        "n": 39,
+        "n": 82,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 0,
           "rare": 12,
-          "rr": 12,
-          "ir": 13,
-          "sir": 2,
-          "pull": 0
+          "rr": 7,
+          "ir": 11,
+          "sir": 51,
+          "pull": 1
         },
         "top": [
           "Pikachu (rare 12)",
@@ -2954,44 +2954,44 @@
       },
       {
         "idx": 2,
-        "text": "Name a Pokémon ex card from Scarlet & Violet",
-        "kind": "card",
-        "n": 195,
+        "text": "Name a Supporter that draws cards",
+        "kind": "trainer",
+        "n": 185,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 7,
-          "ir": 15,
-          "sir": 170,
+          "uncommon": 2,
+          "rare": 2,
+          "rr": 3,
+          "ir": 19,
+          "sir": 159,
           "pull": 0
         },
         "top": [
-          "Pikachu ex (rare 12)",
-          "Mew ex (rare 14)",
-          "Charizard ex (rare 15)"
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
         ]
       },
       {
         "idx": 3,
-        "text": "Name a set released in 2021",
-        "kind": "set",
-        "n": 9,
+        "text": "Name an artist who illustrated a card in the original Wizards era",
+        "kind": "artist",
+        "n": 66,
         "tiers": {
           "miss": 0,
-          "common": 1,
-          "uncommon": 3,
-          "rare": 2,
-          "rr": 2,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
+          "common": 0,
+          "uncommon": 4,
+          "rare": 4,
+          "rr": 8,
+          "ir": 4,
+          "sir": 46,
+          "pull": 0
         },
         "top": [
-          "Evolving Skies (common 5)",
-          "Fusion Strike (uncommon 8)",
-          "Chilling Reign (uncommon 10)"
+          "Ken Sugimori (uncommon 8)",
+          "Mitsuhiro Arita (uncommon 9)",
+          "Kagemaru Himeno (uncommon 10)"
         ]
       },
       {
@@ -3017,44 +3017,44 @@
       },
       {
         "idx": 5,
-        "text": "Name an Item card from Sun & Moon",
-        "kind": "trainer",
-        "n": 80,
+        "text": "Name an artist who illustrated a card from Brilliant Stars",
+        "kind": "artist",
+        "n": 93,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 4,
-          "rare": 1,
-          "rr": 6,
-          "ir": 9,
-          "sir": 60,
-          "pull": 0
+          "uncommon": 2,
+          "rare": 4,
+          "rr": 8,
+          "ir": 30,
+          "sir": 48,
+          "pull": 1
         },
         "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Kagemaru Himeno (rare 12)"
         ]
       },
       {
         "idx": 6,
-        "text": "Name an Item that searches your deck",
-        "kind": "trainer",
-        "n": 92,
+        "text": "Name a set from the original Wizards era",
+        "kind": "set",
+        "n": 18,
         "tiers": {
           "miss": 0,
-          "common": 2,
-          "uncommon": 0,
-          "rare": 2,
-          "rr": 2,
-          "ir": 19,
-          "sir": 67,
-          "pull": 0
+          "common": 0,
+          "uncommon": 5,
+          "rare": 7,
+          "rr": 4,
+          "ir": 1,
+          "sir": 0,
+          "pull": 1
         },
         "top": [
-          "Poké Ball (common 5)",
-          "Ultra Ball (common 7)",
-          "Nest Ball (rare 12)"
+          "Base Set 2 (uncommon 8)",
+          "Base (uncommon 9)",
+          "Team Rocket (uncommon 10)"
         ]
       }
     ]
@@ -3065,38 +3065,38 @@
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Lightning-type Pokémon from the original Wizards era",
+        "text": "Name a Grass-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 19,
+        "n": 46,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 7,
-          "rare": 2,
-          "rr": 6,
-          "ir": 3,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 26,
+          "ir": 16,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Pikachu (uncommon 8)",
-          "Raichu (uncommon 9)",
-          "Magnemite (uncommon 9)"
+          "Exeggutor (rare 12)",
+          "Venusaur (rare 14)",
+          "Bulbasaur (rare 15)"
         ]
       },
       {
         "idx": 1,
         "text": "Name a Water-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 49,
+        "n": 44,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 3,
           "rr": 7,
-          "ir": 30,
-          "sir": 4,
+          "ir": 29,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -3128,197 +3128,44 @@
       },
       {
         "idx": 3,
-        "text": "Name an artist who illustrated a card from Crown Zenith",
-        "kind": "artist",
-        "n": 83,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 13,
-          "ir": 22,
-          "sir": 42,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 13)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name a Pokémon ex card from Scarlet & Violet",
-        "kind": "card",
-        "n": 195,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 3,
-          "rr": 7,
-          "ir": 15,
-          "sir": 170,
-          "pull": 0
-        },
-        "top": [
-          "Pikachu ex (rare 12)",
-          "Mew ex (rare 14)",
-          "Charizard ex (rare 15)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated a card in the original Wizards era",
-        "kind": "artist",
-        "n": 66,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 4,
-          "rr": 8,
-          "ir": 4,
-          "sir": 46,
-          "pull": 0
-        },
-        "top": [
-          "Ken Sugimori (uncommon 8)",
-          "Mitsuhiro Arita (uncommon 9)",
-          "Kagemaru Himeno (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name a set released in 2019",
+        "text": "Name a set released in 2022",
         "kind": "set",
-        "n": 9,
+        "n": 10,
         "tiers": {
           "miss": 0,
           "common": 1,
-          "uncommon": 5,
-          "rare": 2,
+          "uncommon": 3,
+          "rare": 5,
           "rr": 0,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "SWSH Black Star Promos (common 5)",
-          "Cosmic Eclipse (uncommon 8)",
-          "Unified Minds (uncommon 9)"
-        ]
-      }
-    ]
-  },
-  {
-    "day": 22,
-    "date": "2026-12-23",
-    "prompts": [
-      {
-        "idx": 0,
-        "text": "Name a Psychic-type Pokémon from the original Wizards era",
-        "kind": "pokemon",
-        "n": 53,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 3,
-          "rare": 3,
-          "rr": 18,
-          "ir": 7,
-          "sir": 22,
-          "pull": 0
-        },
-        "top": [
-          "Mewtwo (uncommon 8)",
-          "Mew (uncommon 10)",
-          "Gengar (uncommon 11)"
-        ]
-      },
-      {
-        "idx": 1,
-        "text": "Name a Pokémon that has a VMAX card",
-        "kind": "pokemon",
-        "n": 82,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 0,
-          "rare": 12,
-          "rr": 7,
-          "ir": 11,
-          "sir": 51,
-          "pull": 1
-        },
-        "top": [
-          "Pikachu (rare 12)",
-          "Charizard (rare 12)",
-          "Eevee (rare 13)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Sword & Shield era set",
-        "kind": "set",
-        "n": 25,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 3,
-          "rare": 10,
-          "rr": 6,
-          "ir": 6,
-          "sir": 0,
-          "pull": 0
-        },
-        "top": [
-          "Evolving Skies (uncommon 8)",
-          "Brilliant Stars (uncommon 10)",
-          "Crown Zenith (uncommon 11)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name an artist who illustrated at least 30 cards",
-        "kind": "artist",
-        "n": 122,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 9,
-          "ir": 30,
-          "sir": 77,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
+          "Brilliant Stars (common 5)",
+          "Lost Origin (uncommon 8)",
+          "Astral Radiance (uncommon 10)"
         ]
       },
       {
         "idx": 4,
-        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "text": "Name an artist who illustrated a card from Paldean Fates",
         "kind": "artist",
-        "n": 80,
+        "n": 92,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 3,
-          "rr": 16,
-          "ir": 22,
-          "sir": 37,
+          "rare": 5,
+          "rr": 9,
+          "ir": 25,
+          "sir": 51,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 14)"
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 13)"
         ]
       },
       {
@@ -3344,65 +3191,65 @@
       },
       {
         "idx": 6,
-        "text": "Name a Supporter from Scarlet & Violet",
-        "kind": "trainer",
-        "n": 94,
+        "text": "Name an artist who illustrated at least 80 cards",
+        "kind": "artist",
+        "n": 55,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 2,
-          "rare": 1,
-          "rr": 1,
-          "ir": 58,
-          "sir": 32,
-          "pull": 0
+          "rare": 5,
+          "rr": 10,
+          "ir": 34,
+          "sir": 3,
+          "pull": 1
         },
         "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Mitsuhiro Arita (rare 12)"
         ]
       }
     ]
   },
   {
-    "day": 23,
-    "date": "2026-12-24",
+    "day": 22,
+    "date": "2026-12-23",
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Fighting-type Pokémon from the original Wizards era",
+        "text": "Name a Fire-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 31,
+        "n": 20,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 7,
-          "rr": 22,
-          "ir": 0,
+          "uncommon": 6,
+          "rare": 4,
+          "rr": 8,
+          "ir": 1,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Machamp (uncommon 8)",
-          "Dugtrio (rare 12)",
-          "Onix (rare 13)"
+          "Charizard (uncommon 8)",
+          "Ninetales (uncommon 9)",
+          "Vulpix (uncommon 9)"
         ]
       },
       {
         "idx": 1,
         "text": "Name a Fire-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 37,
+        "n": 33,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 2,
-          "rr": 6,
-          "ir": 22,
-          "sir": 2,
+          "rr": 7,
+          "ir": 19,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -3434,17 +3281,17 @@
       },
       {
         "idx": 3,
-        "text": "Name an Item card from Scarlet & Violet",
+        "text": "Name an Item card from Sun & Moon",
         "kind": "trainer",
-        "n": 85,
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
-          "rare": 0,
-          "rr": 8,
-          "ir": 10,
-          "sir": 63,
+          "rare": 1,
+          "rr": 6,
+          "ir": 9,
+          "sir": 60,
           "pull": 0
         },
         "top": [
@@ -3455,72 +3302,72 @@
       },
       {
         "idx": 4,
-        "text": "Name an artist who illustrated at least 80 cards",
-        "kind": "artist",
-        "n": 55,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 10,
-          "ir": 34,
-          "sir": 3,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Mitsuhiro Arita (rare 12)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated a card from Scarlet & Violet",
-        "kind": "artist",
-        "n": 80,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 3,
-          "rr": 16,
-          "ir": 22,
-          "sir": 37,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 14)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name a set released in 2022",
+        "text": "Name a Sun & Moon era set",
         "kind": "set",
-        "n": 10,
+        "n": 18,
         "tiers": {
           "miss": 0,
-          "common": 1,
-          "uncommon": 3,
-          "rare": 5,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 17,
           "rr": 0,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Brilliant Stars (common 5)",
-          "Lost Origin (uncommon 8)",
-          "Astral Radiance (uncommon 10)"
+          "Cosmic Eclipse (rare 12)",
+          "Unified Minds (rare 12)",
+          "SM Black Star Promos (rare 12)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name an artist who illustrated a card from Evolving Skies",
+        "kind": "artist",
+        "n": 82,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 13,
+          "ir": 24,
+          "sir": 38,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 13)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name an artist who illustrated at least 50 cards",
+        "kind": "artist",
+        "n": 85,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 10,
+          "ir": 32,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
         ]
       }
     ]
   },
   {
-    "day": 24,
-    "date": "2026-12-25",
+    "day": 23,
+    "date": "2026-12-24",
     "prompts": [
       {
         "idx": 0,
@@ -3547,16 +3394,16 @@
         "idx": 1,
         "text": "Name a Grass-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 45,
+        "n": 41,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 2,
           "rare": 5,
-          "rr": 8,
-          "ir": 29,
+          "rr": 7,
+          "ir": 27,
           "sir": 0,
-          "pull": 1
+          "pull": 0
         },
         "top": [
           "Exeggutor (uncommon 8)",
@@ -3566,17 +3413,59 @@
       },
       {
         "idx": 2,
-        "text": "Name an Item card from Sword & Shield",
+        "text": "Name a Sword & Shield era set",
+        "kind": "set",
+        "n": 25,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 3,
+          "rare": 10,
+          "rr": 6,
+          "ir": 6,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Evolving Skies (uncommon 8)",
+          "Brilliant Stars (uncommon 10)",
+          "Crown Zenith (uncommon 11)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name an artist who illustrated a card from Scarlet & Violet",
+        "kind": "artist",
+        "n": 80,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 3,
+          "rr": 16,
+          "ir": 22,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Kagemaru Himeno (rare 12)",
+          "Kouki Saitou (rare 14)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an Item card from Scarlet & Violet",
         "kind": "trainer",
-        "n": 103,
+        "n": 85,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 0,
-          "rr": 7,
-          "ir": 7,
-          "sir": 85,
+          "rr": 8,
+          "ir": 10,
+          "sir": 63,
           "pull": 0
         },
         "top": [
@@ -3586,114 +3475,72 @@
         ]
       },
       {
-        "idx": 3,
-        "text": "Name a Supporter that draws cards",
-        "kind": "trainer",
-        "n": 185,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 2,
-          "rr": 3,
-          "ir": 19,
-          "sir": 159,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
-        ]
-      },
-      {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card from Crown Zenith",
-        "kind": "artist",
-        "n": 83,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 13,
-          "ir": 22,
-          "sir": 42,
-          "pull": 1
-        },
-        "top": [
-          "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 13)"
-        ]
-      },
-      {
         "idx": 5,
-        "text": "Name a Scarlet & Violet era set",
-        "kind": "set",
-        "n": 18,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name a set released in 2023",
+        "text": "Name a set released in 2019",
         "kind": "set",
         "n": 9,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 6,
-          "rare": 0,
-          "rr": 2,
+          "common": 1,
+          "uncommon": 5,
+          "rare": 2,
+          "rr": 0,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
+          "SWSH Black Star Promos (common 5)",
+          "Cosmic Eclipse (uncommon 8)",
+          "Unified Minds (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name an artist who illustrated at least 80 cards",
+        "kind": "artist",
+        "n": 55,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 10,
+          "ir": 34,
+          "sir": 3,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Mitsuhiro Arita (rare 12)"
         ]
       }
     ]
   },
   {
-    "day": 25,
-    "date": "2026-12-26",
+    "day": 24,
+    "date": "2026-12-25",
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Fighting-type Pokémon from the original Wizards era",
+        "text": "Name a Lightning-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 31,
+        "n": 19,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 7,
-          "rr": 22,
-          "ir": 0,
+          "uncommon": 7,
+          "rare": 2,
+          "rr": 6,
+          "ir": 3,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Machamp (uncommon 8)",
-          "Dugtrio (rare 12)",
-          "Onix (rare 13)"
+          "Pikachu (uncommon 8)",
+          "Raichu (uncommon 9)",
+          "Magnemite (uncommon 9)"
         ]
       },
       {
@@ -3719,27 +3566,69 @@
       },
       {
         "idx": 2,
-        "text": "Name an artist who illustrated at least 50 cards",
-        "kind": "artist",
-        "n": 85,
+        "text": "Name a Supporter that draws cards",
+        "kind": "trainer",
+        "n": 185,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 10,
-          "ir": 32,
-          "sir": 37,
-          "pull": 1
+          "uncommon": 2,
+          "rare": 2,
+          "rr": 3,
+          "ir": 19,
+          "sir": 159,
+          "pull": 0
         },
         "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (rare 12)",
-          "Mitsuhiro Arita (rare 13)"
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
         ]
       },
       {
         "idx": 3,
+        "text": "Name a Supporter from Sword & Shield",
+        "kind": "trainer",
+        "n": 112,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 1,
+          "rr": 3,
+          "ir": 38,
+          "sir": 68,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Marnie (rare 12)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name a set released in 2019",
+        "kind": "set",
+        "n": 9,
+        "tiers": {
+          "miss": 0,
+          "common": 1,
+          "uncommon": 5,
+          "rare": 2,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "SWSH Black Star Promos (common 5)",
+          "Cosmic Eclipse (uncommon 8)",
+          "Unified Minds (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 5,
         "text": "Name a set released in 2022",
         "kind": "set",
         "n": 10,
@@ -3760,108 +3649,66 @@
         ]
       },
       {
-        "idx": 4,
-        "text": "Name a set released in 2021",
-        "kind": "set",
-        "n": 9,
-        "tiers": {
-          "miss": 0,
-          "common": 1,
-          "uncommon": 3,
-          "rare": 2,
-          "rr": 2,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Evolving Skies (common 5)",
-          "Fusion Strike (uncommon 8)",
-          "Chilling Reign (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated a card from Crown Zenith",
+        "idx": 6,
+        "text": "Name an artist who illustrated at least 80 cards",
         "kind": "artist",
-        "n": 83,
+        "n": 55,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 1,
-          "rare": 4,
-          "rr": 13,
-          "ir": 22,
-          "sir": 42,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 10,
+          "ir": 34,
+          "sir": 3,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 13)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an Item card from Sun & Moon",
-        "kind": "trainer",
-        "n": 80,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 1,
-          "rr": 6,
-          "ir": 9,
-          "sir": 60,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
+          "Ken Sugimori (uncommon 11)",
+          "Mitsuhiro Arita (rare 12)"
         ]
       }
     ]
   },
   {
-    "day": 26,
-    "date": "2026-12-27",
+    "day": 25,
+    "date": "2026-12-26",
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Lightning-type Pokémon from the original Wizards era",
+        "text": "Name a Water-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 19,
+        "n": 49,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 7,
-          "rare": 2,
-          "rr": 6,
-          "ir": 3,
+          "uncommon": 0,
+          "rare": 5,
+          "rr": 24,
+          "ir": 19,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Pikachu (uncommon 8)",
-          "Raichu (uncommon 9)",
-          "Magnemite (uncommon 9)"
+          "Lapras (rare 12)",
+          "Gyarados (rare 13)",
+          "Blastoise (rare 14)"
         ]
       },
       {
         "idx": 1,
         "text": "Name a Fire-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 37,
+        "n": 33,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
           "rare": 2,
-          "rr": 6,
-          "ir": 22,
-          "sir": 2,
+          "rr": 7,
+          "ir": 19,
+          "sir": 0,
           "pull": 1
         },
         "top": [
@@ -3893,16 +3740,148 @@
       },
       {
         "idx": 3,
-        "text": "Name a set released in 2023",
-        "kind": "set",
-        "n": 9,
+        "text": "Name an artist who illustrated a card from Evolving Skies",
+        "kind": "artist",
+        "n": 82,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 6,
-          "rare": 0,
-          "rr": 2,
-          "ir": 0,
+          "uncommon": 1,
+          "rare": 5,
+          "rr": 13,
+          "ir": 24,
+          "sir": 38,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Mitsuhiro Arita (rare 12)",
+          "Kagemaru Himeno (rare 13)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an artist who illustrated at least 50 cards",
+        "kind": "artist",
+        "n": 85,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 1,
+          "rare": 4,
+          "rr": 10,
+          "ir": 32,
+          "sir": 37,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name a Sword & Shield era set",
+        "kind": "set",
+        "n": 25,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 3,
+          "rare": 10,
+          "rr": 6,
+          "ir": 6,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Evolving Skies (uncommon 8)",
+          "Brilliant Stars (uncommon 10)",
+          "Crown Zenith (uncommon 11)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a set from the original Wizards era",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 5,
+          "rare": 7,
+          "rr": 4,
+          "ir": 1,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Base Set 2 (uncommon 8)",
+          "Base (uncommon 9)",
+          "Team Rocket (uncommon 10)"
+        ]
+      }
+    ]
+  },
+  {
+    "day": 26,
+    "date": "2026-12-27",
+    "prompts": [
+      {
+        "idx": 0,
+        "text": "Name a Colorless-type Pokémon from the original Wizards era",
+        "kind": "pokemon",
+        "n": 45,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 3,
+          "rare": 1,
+          "rr": 21,
+          "ir": 18,
+          "sir": 1,
+          "pull": 1
+        },
+        "top": [
+          "Eevee (uncommon 8)",
+          "Meowth (uncommon 10)",
+          "Snorlax (uncommon 11)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Water-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 44,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 3,
+          "rr": 7,
+          "ir": 29,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Lapras (uncommon 8)",
+          "Gyarados (uncommon 9)",
+          "Blastoise (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name a Scarlet & Violet era set",
+        "kind": "set",
+        "n": 18,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 7,
+          "rare": 4,
+          "rr": 4,
+          "ir": 2,
           "sir": 0,
           "pull": 1
         },
@@ -3913,24 +3892,45 @@
         ]
       },
       {
-        "idx": 4,
-        "text": "Name an artist who illustrated a card from Crown Zenith",
+        "idx": 3,
+        "text": "Name an artist who illustrated a card from Scarlet & Violet",
         "kind": "artist",
-        "n": 83,
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 4,
-          "rr": 13,
+          "rare": 3,
+          "rr": 16,
           "ir": 22,
-          "sir": 42,
+          "sir": 37,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
           "Kagemaru Himeno (rare 12)",
-          "Kouki Saitou (rare 13)"
+          "Kouki Saitou (rare 14)"
+        ]
+      },
+      {
+        "idx": 4,
+        "text": "Name an artist who illustrated at least 80 cards",
+        "kind": "artist",
+        "n": 55,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 10,
+          "ir": 34,
+          "sir": 3,
+          "pull": 1
+        },
+        "top": [
+          "5ban Graphics (uncommon 8)",
+          "Ken Sugimori (uncommon 11)",
+          "Mitsuhiro Arita (rare 12)"
         ]
       },
       {
@@ -3956,23 +3956,23 @@
       },
       {
         "idx": 6,
-        "text": "Name an artist who illustrated at least 80 cards",
-        "kind": "artist",
-        "n": 55,
+        "text": "Name a Mega Evolution era set",
+        "kind": "set",
+        "n": 9,
         "tiers": {
           "miss": 0,
-          "common": 0,
-          "uncommon": 2,
+          "common": 2,
+          "uncommon": 1,
           "rare": 5,
-          "rr": 10,
-          "ir": 34,
-          "sir": 3,
+          "rr": 0,
+          "ir": 0,
+          "sir": 0,
           "pull": 1
         },
         "top": [
-          "5ban Graphics (uncommon 8)",
-          "Ken Sugimori (uncommon 11)",
-          "Mitsuhiro Arita (rare 12)"
+          "Mega Evolution (common 5)",
+          "Phantasmal Flames (common 7)",
+          "Ascended Heroes (uncommon 8)"
         ]
       }
     ]
@@ -3983,6 +3983,69 @@
     "prompts": [
       {
         "idx": 0,
+        "text": "Name a Fire-type Pokémon from the original Wizards era",
+        "kind": "pokemon",
+        "n": 20,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 6,
+          "rare": 4,
+          "rr": 8,
+          "ir": 1,
+          "sir": 0,
+          "pull": 1
+        },
+        "top": [
+          "Charizard (uncommon 8)",
+          "Ninetales (uncommon 9)",
+          "Vulpix (uncommon 9)"
+        ]
+      },
+      {
+        "idx": 1,
+        "text": "Name a Grass-type Pokémon that has an ex card",
+        "kind": "pokemon",
+        "n": 41,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 5,
+          "rr": 7,
+          "ir": 27,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Exeggutor (uncommon 8)",
+          "Venusaur (uncommon 11)",
+          "Beedrill (rare 12)"
+        ]
+      },
+      {
+        "idx": 2,
+        "text": "Name a Supporter that draws cards",
+        "kind": "trainer",
+        "n": 185,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 2,
+          "rare": 2,
+          "rr": 3,
+          "ir": 19,
+          "sir": 159,
+          "pull": 0
+        },
+        "top": [
+          "Professor's Research (uncommon 8)",
+          "Judge (uncommon 11)",
+          "Iono (rare 12)"
+        ]
+      },
+      {
+        "idx": 3,
         "text": "Name a set from the original Wizards era",
         "kind": "set",
         "n": 18,
@@ -4003,129 +4066,66 @@
         ]
       },
       {
-        "idx": 1,
-        "text": "Name a Grass-type Pokémon that has an ex card",
-        "kind": "pokemon",
-        "n": 45,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 5,
-          "rr": 8,
-          "ir": 29,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Exeggutor (uncommon 8)",
-          "Venusaur (uncommon 11)",
-          "Beedrill (rare 12)"
-        ]
-      },
-      {
-        "idx": 2,
-        "text": "Name a Grass-type Stage 2 Pokémon",
-        "kind": "pokemon",
-        "n": 25,
-        "tiers": {
-          "miss": 0,
-          "common": 1,
-          "uncommon": 2,
-          "rare": 3,
-          "rr": 18,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Venusaur (common 5)",
-          "Beedrill (uncommon 8)",
-          "Vileplume (uncommon 11)"
-        ]
-      },
-      {
-        "idx": 3,
-        "text": "Name a Sword & Shield era set",
-        "kind": "set",
-        "n": 25,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 3,
-          "rare": 10,
-          "rr": 6,
-          "ir": 6,
-          "sir": 0,
-          "pull": 0
-        },
-        "top": [
-          "Evolving Skies (uncommon 8)",
-          "Brilliant Stars (uncommon 10)",
-          "Crown Zenith (uncommon 11)"
-        ]
-      },
-      {
         "idx": 4,
-        "text": "Name an Item card from Sword & Shield",
-        "kind": "trainer",
-        "n": 103,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 0,
-          "rr": 7,
-          "ir": 7,
-          "sir": 85,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name an artist who illustrated a card from 151",
+        "text": "Name an artist who illustrated at least 30 cards",
         "kind": "artist",
-        "n": 102,
+        "n": 122,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 1,
-          "rare": 3,
-          "rr": 12,
-          "ir": 26,
-          "sir": 59,
+          "rare": 4,
+          "rr": 9,
+          "ir": 30,
+          "sir": 77,
           "pull": 1
         },
         "top": [
           "5ban Graphics (uncommon 8)",
-          "Mitsuhiro Arita (rare 12)",
-          "Kagemaru Himeno (rare 14)"
+          "Ken Sugimori (rare 12)",
+          "Mitsuhiro Arita (rare 13)"
         ]
       },
       {
-        "idx": 6,
-        "text": "Name a Stadium card",
-        "kind": "trainer",
-        "n": 209,
+        "idx": 5,
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 0,
-          "rr": 1,
-          "ir": 31,
-          "sir": 177,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
           "pull": 0
         },
         "top": [
-          "Champions Festival (rr 16)",
-          "Forest of Vitality (ir 20)",
-          "Jamming Tower (ir 20)"
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name an Item that searches your deck",
+        "kind": "trainer",
+        "n": 92,
+        "tiers": {
+          "miss": 0,
+          "common": 2,
+          "uncommon": 0,
+          "rare": 2,
+          "rr": 2,
+          "ir": 19,
+          "sir": 67,
+          "pull": 0
+        },
+        "top": [
+          "Poké Ball (common 5)",
+          "Ultra Ball (common 7)",
+          "Nest Ball (rare 12)"
         ]
       }
     ]
@@ -4136,23 +4136,23 @@
     "prompts": [
       {
         "idx": 0,
-        "text": "Name a Colorless-type Pokémon from the original Wizards era",
+        "text": "Name a Grass-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 45,
+        "n": 46,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 3,
-          "rare": 1,
-          "rr": 21,
-          "ir": 18,
-          "sir": 1,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 26,
+          "ir": 16,
+          "sir": 0,
           "pull": 1
         },
         "top": [
-          "Eevee (uncommon 8)",
-          "Meowth (uncommon 10)",
-          "Snorlax (uncommon 11)"
+          "Exeggutor (rare 12)",
+          "Venusaur (rare 14)",
+          "Bulbasaur (rare 15)"
         ]
       },
       {
@@ -4173,7 +4173,7 @@
         "top": [
           "Pikachu (rare 12)",
           "Charizard (rare 12)",
-          "Eevee (rare 13)"
+          "Mewtwo (rare 13)"
         ]
       },
       {
@@ -4199,27 +4199,6 @@
       },
       {
         "idx": 3,
-        "text": "Name an Item card from Sun & Moon",
-        "kind": "trainer",
-        "n": 80,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 4,
-          "rare": 1,
-          "rr": 6,
-          "ir": 9,
-          "sir": 60,
-          "pull": 0
-        },
-        "top": [
-          "Switch (uncommon 8)",
-          "Rare Candy (uncommon 9)",
-          "Poké Ball (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 4,
         "text": "Name an artist who illustrated a card from Paldean Fates",
         "kind": "artist",
         "n": 92,
@@ -4240,28 +4219,28 @@
         ]
       },
       {
-        "idx": 5,
-        "text": "Name a Sword & Shield era set",
-        "kind": "set",
-        "n": 25,
+        "idx": 4,
+        "text": "Name an Item card from Sun & Moon",
+        "kind": "trainer",
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 3,
-          "rare": 10,
+          "uncommon": 4,
+          "rare": 1,
           "rr": 6,
-          "ir": 6,
-          "sir": 0,
+          "ir": 9,
+          "sir": 60,
           "pull": 0
         },
         "top": [
-          "Evolving Skies (uncommon 8)",
-          "Brilliant Stars (uncommon 10)",
-          "Crown Zenith (uncommon 11)"
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       },
       {
-        "idx": 6,
+        "idx": 5,
         "text": "Name an artist who illustrated at least 30 cards",
         "kind": "artist",
         "n": 122,
@@ -4279,6 +4258,27 @@
           "5ban Graphics (uncommon 8)",
           "Ken Sugimori (rare 12)",
           "Mitsuhiro Arita (rare 13)"
+        ]
+      },
+      {
+        "idx": 6,
+        "text": "Name a Sword & Shield era set",
+        "kind": "set",
+        "n": 25,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 3,
+          "rare": 10,
+          "rr": 6,
+          "ir": 6,
+          "sir": 0,
+          "pull": 0
+        },
+        "top": [
+          "Evolving Skies (uncommon 8)",
+          "Brilliant Stars (uncommon 10)",
+          "Crown Zenith (uncommon 11)"
         ]
       }
     ]
@@ -4310,90 +4310,111 @@
       },
       {
         "idx": 1,
-        "text": "Name a Water-type Pokémon that has an ex card",
+        "text": "Name a Grass-type Pokémon that has an ex card",
         "kind": "pokemon",
-        "n": 49,
+        "n": 41,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 4,
-          "rare": 3,
+          "uncommon": 2,
+          "rare": 5,
           "rr": 7,
-          "ir": 30,
-          "sir": 4,
-          "pull": 1
+          "ir": 27,
+          "sir": 0,
+          "pull": 0
         },
         "top": [
-          "Lapras (uncommon 8)",
-          "Gyarados (uncommon 9)",
-          "Blastoise (uncommon 10)"
+          "Exeggutor (uncommon 8)",
+          "Venusaur (uncommon 11)",
+          "Beedrill (rare 12)"
         ]
       },
       {
         "idx": 2,
-        "text": "Name an Item that searches your deck",
+        "text": "Name an Item card from Sword & Shield",
         "kind": "trainer",
-        "n": 92,
+        "n": 103,
         "tiers": {
           "miss": 0,
-          "common": 2,
-          "uncommon": 0,
-          "rare": 2,
-          "rr": 2,
-          "ir": 19,
-          "sir": 67,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 0,
+          "rr": 7,
+          "ir": 7,
+          "sir": 85,
           "pull": 0
         },
         "top": [
-          "Poké Ball (common 5)",
-          "Ultra Ball (common 7)",
-          "Nest Ball (rare 12)"
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       },
       {
         "idx": 3,
-        "text": "Name a set from the original Wizards era",
+        "text": "Name a Scarlet & Violet era set",
         "kind": "set",
         "n": 18,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 5,
-          "rare": 7,
+          "uncommon": 7,
+          "rare": 4,
           "rr": 4,
-          "ir": 1,
+          "ir": 2,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Base Set 2 (uncommon 8)",
-          "Base (uncommon 9)",
-          "Team Rocket (uncommon 10)"
+          "Paldea Evolved (uncommon 8)",
+          "Paradox Rift (uncommon 9)",
+          "Scarlet & Violet (uncommon 9)"
         ]
       },
       {
         "idx": 4,
-        "text": "Name a Supporter from Scarlet & Violet",
+        "text": "Name a Pokémon ex card from Scarlet & Violet",
+        "kind": "card",
+        "n": 195,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 3,
+          "rr": 7,
+          "ir": 15,
+          "sir": 170,
+          "pull": 0
+        },
+        "top": [
+          "Pikachu ex (rare 12)",
+          "Mew ex (rare 14)",
+          "Charizard ex (rare 15)"
+        ]
+      },
+      {
+        "idx": 5,
+        "text": "Name a Supporter from Sword & Shield",
         "kind": "trainer",
-        "n": 94,
+        "n": 112,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 2,
           "rare": 1,
-          "rr": 1,
-          "ir": 58,
-          "sir": 32,
+          "rr": 3,
+          "ir": 38,
+          "sir": 68,
           "pull": 0
         },
         "top": [
           "Professor's Research (uncommon 8)",
           "Judge (uncommon 11)",
-          "Iono (rare 12)"
+          "Marnie (rare 12)"
         ]
       },
       {
-        "idx": 5,
+        "idx": 6,
         "text": "Name an artist who illustrated a card from 151",
         "kind": "artist",
         "n": 102,
@@ -4411,27 +4432,6 @@
           "5ban Graphics (uncommon 8)",
           "Mitsuhiro Arita (rare 12)",
           "Kagemaru Himeno (rare 14)"
-        ]
-      },
-      {
-        "idx": 6,
-        "text": "Name an XY era set",
-        "kind": "set",
-        "n": 16,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 1,
-          "rare": 13,
-          "rr": 1,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "XY Black Star Promos (uncommon 8)",
-          "BREAKthrough (rare 12)",
-          "Primal Clash (rare 12)"
         ]
       }
     ]
@@ -4463,48 +4463,90 @@
       },
       {
         "idx": 1,
-        "text": "Name a Scarlet & Violet era set",
-        "kind": "set",
-        "n": 18,
+        "text": "Name a Pokémon that has a VMAX card",
+        "kind": "pokemon",
+        "n": 82,
         "tiers": {
           "miss": 0,
           "common": 0,
-          "uncommon": 7,
-          "rare": 4,
-          "rr": 4,
-          "ir": 2,
-          "sir": 0,
+          "uncommon": 0,
+          "rare": 12,
+          "rr": 7,
+          "ir": 11,
+          "sir": 51,
           "pull": 1
         },
         "top": [
-          "Paldea Evolved (uncommon 8)",
-          "Paradox Rift (uncommon 9)",
-          "Scarlet & Violet (uncommon 9)"
+          "Pikachu (rare 12)",
+          "Charizard (rare 12)",
+          "Eevee (rare 13)"
         ]
       },
       {
         "idx": 2,
-        "text": "Name a Water-type Stage 2 Pokémon",
-        "kind": "pokemon",
-        "n": 21,
+        "text": "Name a Stadium card",
+        "kind": "trainer",
+        "n": 209,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 0,
+          "rare": 0,
+          "rr": 1,
+          "ir": 31,
+          "sir": 177,
+          "pull": 0
+        },
+        "top": [
+          "Champions Festival (rr 16)",
+          "Forest of Vitality (ir 20)",
+          "Jamming Tower (ir 20)"
+        ]
+      },
+      {
+        "idx": 3,
+        "text": "Name a set released in 2021",
+        "kind": "set",
+        "n": 9,
         "tiers": {
           "miss": 0,
           "common": 1,
-          "uncommon": 2,
-          "rare": 4,
-          "rr": 13,
+          "uncommon": 3,
+          "rare": 2,
+          "rr": 2,
           "ir": 0,
           "sir": 0,
           "pull": 1
         },
         "top": [
-          "Blastoise (common 5)",
-          "Greninja (uncommon 8)",
-          "Poliwrath (uncommon 11)"
+          "Evolving Skies (common 5)",
+          "Fusion Strike (uncommon 8)",
+          "Chilling Reign (uncommon 10)"
         ]
       },
       {
-        "idx": 3,
+        "idx": 4,
+        "text": "Name an artist who illustrated a card in the original Wizards era",
+        "kind": "artist",
+        "n": 66,
+        "tiers": {
+          "miss": 0,
+          "common": 0,
+          "uncommon": 4,
+          "rare": 4,
+          "rr": 8,
+          "ir": 4,
+          "sir": 46,
+          "pull": 0
+        },
+        "top": [
+          "Ken Sugimori (uncommon 8)",
+          "Mitsuhiro Arita (uncommon 9)",
+          "Kagemaru Himeno (uncommon 10)"
+        ]
+      },
+      {
+        "idx": 5,
         "text": "Name an artist who illustrated a card from 151",
         "kind": "artist",
         "n": 102,
@@ -4525,66 +4567,24 @@
         ]
       },
       {
-        "idx": 4,
-        "text": "Name a Black & White era set",
-        "kind": "set",
-        "n": 13,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 5,
-          "rare": 7,
-          "rr": 0,
-          "ir": 0,
-          "sir": 0,
-          "pull": 1
-        },
-        "top": [
-          "Boundaries Crossed (uncommon 8)",
-          "Legendary Treasures (uncommon 9)",
-          "Plasma Storm (uncommon 10)"
-        ]
-      },
-      {
-        "idx": 5,
-        "text": "Name a Supporter that draws cards",
-        "kind": "trainer",
-        "n": 185,
-        "tiers": {
-          "miss": 0,
-          "common": 0,
-          "uncommon": 2,
-          "rare": 2,
-          "rr": 3,
-          "ir": 19,
-          "sir": 159,
-          "pull": 0
-        },
-        "top": [
-          "Professor's Research (uncommon 8)",
-          "Judge (uncommon 11)",
-          "Iono (rare 12)"
-        ]
-      },
-      {
         "idx": 6,
-        "text": "Name an artist who illustrated a card in the original Wizards era",
-        "kind": "artist",
-        "n": 66,
+        "text": "Name an Item card from Sun & Moon",
+        "kind": "trainer",
+        "n": 80,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 4,
-          "rare": 4,
-          "rr": 8,
-          "ir": 4,
-          "sir": 46,
+          "rare": 1,
+          "rr": 6,
+          "ir": 9,
+          "sir": 60,
           "pull": 0
         },
         "top": [
-          "Ken Sugimori (uncommon 8)",
-          "Mitsuhiro Arita (uncommon 9)",
-          "Kagemaru Himeno (uncommon 10)"
+          "Switch (uncommon 8)",
+          "Rare Candy (uncommon 9)",
+          "Poké Ball (uncommon 10)"
         ]
       }
     ]

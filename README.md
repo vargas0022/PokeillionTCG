@@ -69,7 +69,13 @@ The daily cron finalizes yesterday's valid picks, then makes sure today and the 
 
 ## Supabase
 
-Apply `supabase/migrations/20261202120000_init.sql` to a Postgres database. The SQL enables row level security, grants nothing to `anon` or `authenticated`, and exposes `lock_prompt_and_maybe_finish` to `service_role` only. The Next.js server uses the service role key and never sends it to the client.
+Apply `supabase/migrations/20261202120000_init.sql` to a Postgres database. The SQL enables row level security and grants nothing to `anon` or `authenticated`. The service role may execute three functions:
+
+- `lock_prompt_and_maybe_finish` locks one prompt and, on the seventh lock, updates the streak.
+- `insert_day_bundle` inserts a day, its prompts, and its answer values in one transaction. A second insert of the same day does nothing.
+- `finalize_day_picks` claims the day before it adds pick counts, so two overlapping calls cannot double-count.
+
+The Next.js server uses the service role key and never sends it to the client.
 
 This repository does not provision a Supabase project.
 
@@ -77,7 +83,7 @@ This repository does not provision a Supabase project.
 
 1. Import the repo and set the environment variables above.
 2. `vercel.json` schedules `/api/cron/daily` at `0 0 * * *` (00:00 UTC). Vercel sends `Authorization: Bearer $CRON_SECRET`.
-3. Deploy. Card images load in the browser from `images.pokemontcg.io`. If that host is blocked, the reveal falls back to a tier tile and the game stays playable.
+3. Deploy. Card images load in the browser from `images.pokemontcg.io` and `images.scrydex.com`. If those hosts are blocked, the reveal falls back to a tier tile and the game stays playable.
 
 This repository does not deploy itself.
 

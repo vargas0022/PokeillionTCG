@@ -8,8 +8,9 @@ import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import type { ArtistEntity, CardNameEntity, CardRef, CompactCard, PokemonEntity, SetEntity, TrainerEntity } from "@/engine/catalog";
+import { mentionsDraw } from "@/engine/card-text";
 import { normalize } from "@/engine/normalize";
-import { baseSpeciesKey, isJunkCardName } from "@/engine/species";
+import { baseSpeciesKey, displaySpeciesName, isJunkCardName } from "@/engine/species";
 
 const CUTOFF = "2026-12-02";
 const SOURCE_URL = "https://github.com/PokemonTCG/pokemon-tcg-data";
@@ -99,7 +100,7 @@ function mechanicsOf(subtypes: string[]): PokemonEntity["mechanics"] {
 function tokensOf(rules: string[] | undefined): string[] {
   const text = (rules ?? []).join(" ").toLowerCase();
   const tokens: string[] = [];
-  if (/\bdraws?\b/.test(text)) tokens.push("draw");
+  if (mentionsDraw([text])) tokens.push("draw");
   if (/search your deck/.test(text)) tokens.push("search");
   return tokens;
 }
@@ -254,7 +255,7 @@ function main(): void {
     const mechanics = new Set<PokemonEntity["mechanics"][number]>();
     for (const card of cards) for (const mechanic of mechanicsOf(card.subtypes)) mechanics.add(mechanic);
     const series = [...new Set(cards.map((card) => card.series))].sort();
-    const display = displayName(mode((plain.length > 0 ? plain : cards).map((card) => card.name)) ?? cards[0]!.name);
+    const display = displaySpeciesName(key);
     const pick = (pred: (card: Held) => boolean) => {
       const found = latest(cards.filter(pred), setById);
       return found ? refOf(found, setById.get(found.setId)?.name ?? found.setId) : null;

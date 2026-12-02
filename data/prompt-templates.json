@@ -702,19 +702,6 @@
     }
   },
   {
-    "id": "pokemon-fairy-ex",
-    "text": "Name a Fairy-type Pokémon that has an ex card",
-    "kind": "pokemon",
-    "noun": "Pokémon",
-    "groupBy": "pokemon",
-    "era": "modern",
-    "ease": "normal",
-    "params": {
-      "type": "Fairy",
-      "mechanic": "ex"
-    }
-  },
-  {
     "id": "pokemon-vmax",
     "text": "Name a Pokémon that has a VMAX card",
     "kind": "pokemon",

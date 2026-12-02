@@ -80,8 +80,10 @@ export class SupabaseGameStore implements GameStore {
   async getDay(day: number): Promise<StoredDay | null> {
     const dayRow = must(await this.db.from("days").select("*").eq("day", day).maybeSingle()) as Row | null;
     if (!dayRow) return null;
-    const prompts = await this.fetchAll("day_prompts", (query) => query.eq("day", day).order("idx"));
-    const values = await this.fetchAll("day_answer_values", (query) => query.eq("day", day));
+    const prompts = await this.fetchAll("day_prompts", (query) => query.eq("day", day).order("day").order("idx"));
+    const values = await this.fetchAll("day_answer_values", (query) =>
+      query.eq("day", day).order("day").order("idx").order("entity_id"),
+    );
     return {
       day,
       date: String(dayRow.date),
@@ -277,7 +279,9 @@ export class SupabaseGameStore implements GameStore {
   }
 
   async getPicks(fingerprint: string): Promise<Record<string, number>> {
-    const rows = await this.fetchAll("answer_pick_counts", (query) => query.eq("prompt_fingerprint", fingerprint));
+    const rows = await this.fetchAll("answer_pick_counts", (query) =>
+      query.eq("prompt_fingerprint", fingerprint).order("prompt_fingerprint").order("entity_id"),
+    );
     const picks: Record<string, number> = {};
     for (const row of rows) picks[String(row.entity_id)] = Number(row.picks ?? 0);
     return picks;

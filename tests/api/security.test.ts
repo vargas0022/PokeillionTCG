@@ -1,4 +1,4 @@
-import { beforeEach, describe, expect, it } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 import { POST as answerRoute } from "@/app/api/answer/route";
 import { GET as answersRoute } from "@/app/api/answers/route";
 import { GET as cronRoute } from "@/app/api/cron/daily/route";
@@ -59,6 +59,28 @@ function fixture(): StoredDay {
             tier: "uncommon",
             pull: false,
             weight: 4,
+            aliases: [],
+            card: null,
+          },
+        ],
+      },
+      {
+        idx: 1,
+        text: "Name a second Pokémon",
+        kind: "pokemon",
+        noun: "Pokémon",
+        groupBy: "pokemon",
+        time: 20,
+        templateId: "fixture-1",
+        fingerprint: "fp-1",
+        answers: [
+          {
+            entityId: "pokemon:pikachu",
+            displayName: "Pikachu",
+            points: 5,
+            tier: "common",
+            pull: false,
+            weight: 2,
             aliases: [],
             card: null,
           },
@@ -177,19 +199,98 @@ describe("request limits and auth", () => {
     expect(response.body).toEqual({ error: "A new day started. Reload." });
   });
 
-  it("rejects a start that skips ahead", async () => {
+  it("rejects a start that skips ahead of the open prompt", async () => {
     const response = await call(startRoute, "http://localhost/api/start", {
       method: "POST",
       body: JSON.stringify({ player, day: 1, idx: 1 }),
     });
     expect(response.status).toBe(400);
     expect(response.body).toEqual({ error: "bad idx" });
+    expect(await store.getPrompt(player, 1, 1)).toBeNull();
   });
 
   it("hides answers until that prompt is locked", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    expect(await store.getPrompt(player, 1, 0)).toMatchObject({ lockedAt: null });
     const response = await call(answersRoute, `http://localhost/api/answers?player=${player}&idx=0`);
     expect(response.status).toBe(400);
     expect(response.body).toEqual({ error: "not finished" });
+  });
+
+  it("does not fuzzy-match when sure is true", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0, answer: "venasaur", final: true, sure: true }),
+    });
+    expect(response.body.status).not.toBe("typo");
+    expect(response.body.status).not.toBe("valid");
+  });
+
+  it("rejects a confirmation entity that the answer text did not match", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        player,
+        day: 1,
+        idx: 0,
+        answer: "Venusaur",
+        entityId: "pokemon:charizard",
+        final: true,
+        sure: true,
+      }),
+    });
+    expect(response.body).toMatchObject({ status: "invalid", retry: true });
+    expect((await store.getPrompt(player, 1, 0))?.lockedAt).toBeNull();
+  });
+
+  it("locks a timed-out confirmation before accepting the entity", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    now += 20_000;
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        player,
+        day: 1,
+        idx: 0,
+        answer: "Venusaur",
+        entityId: "pokemon:venusaur",
+        final: true,
+        sure: true,
+      }),
+    });
+    expect(response.body).toEqual({ status: "timeout", retry: false, points: 0, tier: "miss", pull: false });
+    const row = await store.getPrompt(player, 1, 0);
+    expect(row?.status).toBe("timeout");
+    expect(row?.lockedAt).not.toBeNull();
+    expect(row?.points).toBe(0);
+  });
+
+  it("logs handler failures and still returns JSON", async () => {
+    const boom = new MemoryStore();
+    await boom.insertDay(fixture());
+    boom.getDay = () => Promise.reject(new Error("boom"));
+    useStore(boom);
+    const spy = vi.spyOn(console, "error").mockImplementation(() => undefined);
+    const response = await call(todayRoute, `http://localhost/api/today?player=${player}`);
+    expect(response.status).toBe(500);
+    expect(response.body).toEqual({ error: "server error" });
+    expect(response.cache).toBe("no-store");
+    expect(spy).toHaveBeenCalled();
+    spy.mockRestore();
   });
 
   it("times out in the handler even when the store would accept a valid lock", async () => {

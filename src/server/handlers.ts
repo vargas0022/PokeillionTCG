@@ -105,7 +105,10 @@ function cardPayload(answer: StoredAnswer | undefined) {
 function guard(work: () => Promise<Response> | Response): Promise<Response> {
   return Promise.resolve()
     .then(work)
-    .catch(() => json({ error: "server error" }, 500));
+    .catch((error: unknown) => {
+      console.error(error);
+      return json({ error: "server error" }, 500);
+    });
 }
 
 function cronAuthorized(header: string | null, secret: string | undefined): boolean {
@@ -226,9 +229,49 @@ async function rawAnswer(req: Request): Promise<Response> {
   const sure = opened.body?.sure === true;
   const forcedId = asString(opened.body?.entityId);
 
+  if (remain === 0) {
+    const locked = await opened.store.lockPrompt({
+      player: opened.player,
+      day: opened.day,
+      idx,
+      now,
+      status: "timeout",
+      rawAnswer: raw,
+      entityId: null,
+      points: 0,
+    });
+    if (!locked.ok) {
+      if (locked.reason !== "already") return json({ error: "not started" }, 400);
+      return json({ status: "already", retry: false, idx, result: resultOf(locked.row, day) });
+    }
+    return json({ status: "timeout", retry: false, points: 0, tier: "miss", pull: false });
+  }
+
   if (sure && forcedId) {
-    const forced = answerEntity(prompt, forcedId);
-    const rejectedCount = (await opened.store.getAttempts(opened.player, opened.day, idx)).filter((attempt) => attempt.rejected).length;
+    const priorAttempts = await opened.store.getAttempts(opened.player, opened.day, idx);
+    const probed = matchAnswer({
+      raw,
+      kind: prompt.kind,
+      groupBy: prompt.groupBy,
+      answers: namedAnswers(prompt),
+      catalog: runtime.catalog,
+      attempts: priorAttempts.map((attempt) => ({
+        normalized: attempt.normalized,
+        entityId: attempt.entityId,
+        rejected: attempt.rejected,
+      })),
+      locked: false,
+      remainingMs: remain,
+      sure: false,
+    });
+    const candidates =
+      probed.status === "valid" || probed.status === "typo" || probed.status === "invalid"
+        ? [probed.entityId]
+        : probed.status === "ambiguous"
+          ? probed.options.map((option) => option.id)
+          : [];
+    const forced = candidates.includes(forcedId) ? answerEntity(prompt, forcedId) : undefined;
+    const rejectedCount = priorAttempts.filter((attempt) => attempt.rejected).length;
     if (!forced) {
       if (rejectedCount < MAX_REJECTED_ATTEMPTS) {
         await opened.store.addAttempt({
@@ -270,24 +313,6 @@ async function rawAnswer(req: Request): Promise<Response> {
       splash: splashFor(forced.tier),
       ...(card ? { card } : {}),
     });
-  }
-
-  if (remain === 0) {
-    const locked = await opened.store.lockPrompt({
-      player: opened.player,
-      day: opened.day,
-      idx,
-      now,
-      status: "timeout",
-      rawAnswer: raw,
-      entityId: null,
-      points: 0,
-    });
-    if (!locked.ok) {
-      if (locked.reason !== "already") return json({ error: "not started" }, 400);
-      return json({ status: "already", retry: false, idx, result: resultOf(locked.row, day) });
-    }
-    return json({ status: "timeout", retry: false, points: 0, tier: "miss", pull: false });
   }
 
   const attempts = await opened.store.getAttempts(opened.player, opened.day, idx);

@@ -1,9 +1,11 @@
 const MECHANIC_SUFFIXES = [
   "v-union",
+  "tag team",
   "lv x",
   "lv.x",
   "vmax",
   "vstar",
+  "legend",
   "break",
   "prime",
   "ex",

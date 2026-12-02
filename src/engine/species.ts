@@ -11,6 +11,7 @@ const LEADING = new Set([
   "galarian",
   "hisuian",
   "paldean",
+  "m",
 ]);
 
 /** Blank or underscore placeholders such as "_____'s Pikachu". */
@@ -48,4 +49,24 @@ export function baseSpeciesKey(raw: string): string {
   }
   key = stripMechanicSuffix(key.replace(/ [xy]$/, "").trim());
   return key;
+}
+
+/** Title-case a collapsed species key for the answer the player sees. */
+export function displaySpeciesName(key: string): string {
+  return key
+    .split(" ")
+    .map((word) => {
+      if (word === "&") return word;
+      return word
+        .split("-")
+        .map((part) => (part.length === 0 ? part : part.charAt(0).toUpperCase() + part.slice(1)))
+        .join("-");
+    })
+    .join(" ");
+}
+
+const MECHANIC_TAIL = /(?:^|\s|-)(ex|gx|v|vmax|vstar|break|lv\.?x|prime|legend|tag team)$/i;
+
+export function hasMechanicDisplay(name: string): boolean {
+  return MECHANIC_TAIL.test(name) || /^M /.test(name);
 }

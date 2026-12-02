@@ -1,3 +1,18 @@
+-- Roles exist on Supabase. Create them here so a plain Postgres can apply this file.
+do $$
+begin
+  if not exists (select 1 from pg_roles where rolname = 'anon') then
+    create role anon nologin;
+  end if;
+  if not exists (select 1 from pg_roles where rolname = 'authenticated') then
+    create role authenticated nologin;
+  end if;
+  if not exists (select 1 from pg_roles where rolname = 'service_role') then
+    create role service_role nologin bypassrls;
+  end if;
+end
+$$;
+
 -- PokeillionTCG v1 schema.
 -- Player ids are client-generated UUID v4 values, so the primary key is the
 -- anonymous id itself rather than a database identity sequence.
@@ -27,6 +42,7 @@ create table public.days (
   created_at timestamptz not null default now(),
   rarity_frozen boolean not null default true,
   finalized boolean not null default false,
+  finalized_at timestamptz,
   reviewed boolean not null default true,
   constraint days_day_positive check (day > 0)
 );
@@ -244,8 +260,15 @@ set search_path = public
 as $$
 declare
   v_count integer := 0;
+  v_claimed integer;
 begin
-  if not exists (select 1 from public.days where day = p_day and finalized = false) then
+  perform pg_advisory_xact_lock(p_day);
+  update public.days
+  set finalized = true, finalized_at = now()
+  where day = p_day and finalized = false
+  returning day into v_claimed;
+
+  if v_claimed is null then
     return 0;
   end if;
 
@@ -261,8 +284,6 @@ begin
     days_seen = public.answer_pick_counts.days_seen + 1;
 
   get diagnostics v_count = row_count;
-
-  update public.days set finalized = true where day = p_day and finalized = false;
   return v_count;
 end;
 $$;
@@ -275,10 +296,9 @@ set search_path = public
 as $$
 declare
   v_day integer := (p_payload->>'day')::integer;
+  v_inserted integer;
 begin
-  if exists (select 1 from public.days where day = v_day) then
-    return;
-  end if;
+  perform pg_advisory_xact_lock(v_day);
 
   insert into public.days (day, date, label, rarity_frozen, finalized, reviewed)
   values (
@@ -288,7 +308,13 @@ begin
     true,
     false,
     coalesce((p_payload->>'reviewed')::boolean, true)
-  );
+  )
+  on conflict (day) do nothing
+  returning day into v_inserted;
+
+  if v_inserted is null then
+    return;
+  end if;
 
   insert into public.day_prompts (day, idx, text, kind, noun, group_by, time_s, template_id, prompt_fingerprint)
   select

@@ -9,6 +9,7 @@ class Query {
   private action: "select" | "upsert" | "insert" | "update" = "select";
   private payload: unknown;
   private single = false;
+  private orders: string[] = [];
   private ranged = false;
   private fromIdx = 0;
   private toIdx = 999;
@@ -50,7 +51,9 @@ class Query {
     return this;
   }
 
-  order(): this {
+  order(column: string): this {
+    this.orders.push(column);
+    this.db.log.push(`${this.table}.order:${column}`);
     return this;
   }
 
@@ -81,6 +84,7 @@ class Query {
       action: this.action,
       payload: this.payload,
       single: this.single,
+      orders: this.orders,
       ranged: this.ranged,
       fromIdx: this.fromIdx,
       toIdx: this.toIdx,
@@ -113,7 +117,15 @@ class MockDb {
       this.tables.set(snap.table, rows);
       return { data: null, error: null };
     }
-    const matched = rows.filter((row) => snap.filters.every(([column, value]) => row[column] === value));
+    const matched = rows
+      .filter((row) => snap.filters.every(([column, value]) => row[column] === value))
+      .sort((left, right) => {
+        for (const column of snap.orders) {
+          const compared = String(left[column] ?? "").localeCompare(String(right[column] ?? ""), undefined, { numeric: true });
+          if (compared !== 0) return compared;
+        }
+        return 0;
+      });
     if (snap.single) return { data: matched[0] ?? null, error: null };
     const page = snap.ranged ? matched.slice(snap.fromIdx, snap.toIdx + 1) : matched.slice(0, 1000);
     return { data: page, error: null };
@@ -228,6 +240,10 @@ describe("SupabaseGameStore", () => {
     const day = await store.getDay(4);
     expect(day?.prompts[0]?.answers).toHaveLength(total);
     expect(day?.reviewed).toBe(false);
+    expect(db.log).toContain("day_answer_values.order:day");
+    expect(db.log).toContain("day_answer_values.order:idx");
+    expect(db.log).toContain("day_answer_values.order:entity_id");
+    expect(db.log).toContain("day_prompts.order:idx");
   });
 
   it("surfaces RPC errors", async () => {

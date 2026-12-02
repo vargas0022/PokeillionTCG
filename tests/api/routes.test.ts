@@ -185,7 +185,13 @@ describe("api routes", () => {
       headers: withPlayer(player),
       body: JSON.stringify({ player, day: 1, idx: 0, answer: "venasaur", final: true, sure: false }),
     });
-    expect(typo.body).toMatchObject({ status: "typo", name: "Venusaur", retry: true, remainingMs: 17_000 });
+    expect(typo.body).toMatchObject({
+      status: "typo",
+      name: "Venusaur",
+      entityId: "pokemon:venusaur",
+      retry: true,
+      remainingMs: 17_000,
+    });
 
     now += 2_000;
     const again = await call(startRoute, "http://localhost/api/start", {
@@ -227,7 +233,7 @@ describe("api routes", () => {
       headers: withPlayer(player),
       body: JSON.stringify({ player, day: 1, idx: 0, answer: "charzard", final: true, sure: false }),
     });
-    expect(typo.body).toMatchObject({ status: "typo", name: "Charizard" });
+    expect(typo.body).toMatchObject({ status: "typo", name: "Charizard", entityId: "pokemon:charizard" });
     const invalid = await call(answerRoute, "http://localhost/api/answer", {
       method: "POST",
       headers: withPlayer(player),

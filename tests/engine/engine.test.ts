@@ -1,4 +1,6 @@
 import { describe, expect, it } from "vitest";
+import { mentionsDraw } from "@/engine/card-text";
+import { baseSpeciesKey } from "@/engine/species";
 import { APP_NAME } from "@/config/app";
 import { TIER_POINTS, type Tier } from "@/contract";
 import { remainingMs } from "@/engine/clock";
@@ -69,6 +71,21 @@ function ask(overrides: Partial<Parameters<typeof matchAnswer>[0]> & Pick<Parame
     ...overrides,
   });
 }
+
+describe("species and card text", () => {
+  it("collapses an XY mega prefix onto the base species", () => {
+    expect(baseSpeciesKey("M Charizard-EX")).toBe("charizard");
+    expect(baseSpeciesKey("Charizard")).toBe("charizard");
+    expect(baseSpeciesKey("Mew")).toBe("mew");
+  });
+
+  it("detects draw and draws without matching unrelated words", () => {
+    expect(mentionsDraw(["Each player draws 4 cards."])).toBe(true);
+    expect(mentionsDraw(["Draw 2 cards."])).toBe(true);
+    expect(mentionsDraw(["Search your deck for a Pokemon."])).toBe(false);
+    expect(mentionsDraw(["Shuffle your hand into your deck."])).toBe(false);
+  });
+});
 
 describe("normalize", () => {
   it("folds diacritics, case, and whitespace", () => {

@@ -5,6 +5,7 @@ import { GET as cronRoute } from "@/app/api/cron/daily/route";
 import { POST as startRoute } from "@/app/api/start/route";
 import { GET as todayRoute } from "@/app/api/today/route";
 import { API_HEADER, API_HEADER_VALUE } from "@/config/app";
+import { MAX_REJECTED_ATTEMPTS } from "@/server/http";
 import type { StoredDay } from "@/engine/materialize";
 import type { NamedEntity } from "@/engine/match";
 import { MemoryStore } from "@/server/memory-store";
@@ -324,6 +325,119 @@ describe("request limits and auth", () => {
       points: 18,
     });
     expect(locked).toMatchObject({ ok: true, status: "timeout", points: 0 });
+  });
+
+  it("confirms a typo by the suggested entity id", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        player,
+        day: 1,
+        idx: 0,
+        answer: "venasaur",
+        entityId: "pokemon:venusaur",
+        final: true,
+        sure: true,
+      }),
+    });
+    expect(response.body).toMatchObject({ status: "valid", groupName: "Venusaur", points: 18 });
+    expect(await store.getPrompt(player, 1, 0)).toMatchObject({
+      status: "valid",
+      entityId: "pokemon:venusaur",
+      points: 18,
+    });
+  });
+
+  it("confirms one ambiguous chip by its entity id", async () => {
+    const day = fixture();
+    day.prompts[0] = {
+      idx: 0,
+      text: "Name a Professor",
+      kind: "trainer",
+      noun: "Trainer",
+      groupBy: "trainer",
+      time: 20,
+      templateId: "professors",
+      fingerprint: "professors",
+      answers: [
+        {
+          entityId: "trainer:oak",
+          displayName: "Professor Oak",
+          points: 8,
+          tier: "uncommon",
+          pull: false,
+          weight: 2,
+          aliases: [],
+          card: null,
+        },
+        {
+          entityId: "trainer:elm",
+          displayName: "Professor Elm",
+          points: 12,
+          tier: "rare",
+          pull: false,
+          weight: 1,
+          aliases: [],
+          card: null,
+        },
+      ],
+    };
+    const local = new MemoryStore();
+    await local.insertDay(day);
+    useStore(local);
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        player,
+        day: 1,
+        idx: 0,
+        answer: "professor",
+        entityId: "trainer:oak",
+        final: true,
+        sure: true,
+      }),
+    });
+    expect(response.body).toMatchObject({ status: "valid", groupName: "Professor Oak", points: 8 });
+    expect(await local.getPrompt(player, 1, 0)).toMatchObject({ entityId: "trainer:oak", points: 8 });
+  });
+
+  it("stops recording rejected confirms after 30 attempts", async () => {
+    await call(startRoute, "http://localhost/api/start", {
+      method: "POST",
+      body: JSON.stringify({ player, day: 1, idx: 0 }),
+    });
+    for (let index = 0; index < MAX_REJECTED_ATTEMPTS; index += 1) {
+      await store.addAttempt({
+        player,
+        day: 1,
+        idx: 0,
+        normalized: `miss-${index}`,
+        entityId: "pokemon:mewtwo",
+        rejected: true,
+      });
+    }
+    const response = await call(answerRoute, "http://localhost/api/answer", {
+      method: "POST",
+      body: JSON.stringify({
+        player,
+        day: 1,
+        idx: 0,
+        answer: "Venusaur",
+        entityId: "pokemon:mewtwo",
+        final: true,
+        sure: true,
+      }),
+    });
+    expect(response.body).toMatchObject({ status: "invalid", retry: true });
+    expect(await store.getAttempts(player, 1, 0)).toHaveLength(MAX_REJECTED_ATTEMPTS);
   });
 
   it("confirms the entity id instead of a lookalike name", async () => {

@@ -1,8 +1,28 @@
+import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import EmbeddedPostgres from "embedded-postgres";
 import pg from "pg";
+
+/** Prefer a UTF-8 locale initdb can actually open on this machine. */
+function clusterLocale(): string {
+  let listed = "";
+  try {
+    listed = execFileSync("locale", ["-a"], { encoding: "utf8" });
+  } catch {
+    listed = "";
+  }
+  const have = new Set(
+    listed
+      .split(/\r?\n/)
+      .map((line) => line.trim().toLowerCase().replace(/-/g, ""))
+      .filter((line) => line.length > 0),
+  );
+  if (have.has("en_us.utf8")) return "en_US.UTF-8";
+  if (have.has("c.utf8")) return "C.UTF-8";
+  return "C";
+}
 
 const PORT = 55432;
 const DIR = path.join("/tmp", `pokeillion-pg-${process.pid}`);
@@ -21,12 +41,17 @@ function client(): pg.Client {
 
 describe("sql rpc", () => {
   beforeAll(async () => {
+    const locale = clusterLocale();
+    process.env.LANG = locale;
+    process.env.LC_ALL = locale;
     postgres = new EmbeddedPostgres({
       databaseDir: DIR,
       port: PORT,
       user: "postgres",
       password: "password",
       persistent: false,
+      initdbFlags: [`--locale=${locale}`, `--lc-messages=${locale}`],
+      postgresFlags: ["-c", `lc_messages=${locale}`],
       onLog: () => undefined,
       onError: () => undefined,
     });

@@ -339,8 +339,8 @@
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
+          "rare": 13,
+          "rr": 11,
           "ir": 13,
           "sir": 2,
           "pull": 0
@@ -1563,8 +1563,8 @@
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
+          "rare": 13,
+          "rr": 11,
           "ir": 13,
           "sir": 2,
           "pull": 0
@@ -1585,8 +1585,8 @@
           "common": 1,
           "uncommon": 2,
           "rare": 3,
-          "rr": 18,
-          "ir": 0,
+          "rr": 17,
+          "ir": 1,
           "sir": 0,
           "pull": 1
         },
@@ -2022,8 +2022,8 @@
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
+          "rare": 13,
+          "rr": 11,
           "ir": 13,
           "sir": 2,
           "pull": 0
@@ -2657,8 +2657,8 @@
           "uncommon": 0,
           "rare": 0,
           "rr": 21,
-          "ir": 17,
-          "sir": 229,
+          "ir": 18,
+          "sir": 228,
           "pull": 1
         },
         "top": [
@@ -2787,8 +2787,8 @@
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
+          "rare": 13,
+          "rr": 11,
           "ir": 13,
           "sir": 2,
           "pull": 0
@@ -3373,16 +3373,16 @@
         "idx": 0,
         "text": "Name a Psychic-type Pokémon from the original Wizards era",
         "kind": "pokemon",
-        "n": 53,
+        "n": 31,
         "tiers": {
           "miss": 0,
           "common": 0,
           "uncommon": 3,
           "rare": 3,
           "rr": 18,
-          "ir": 7,
-          "sir": 22,
-          "pull": 0
+          "ir": 6,
+          "sir": 0,
+          "pull": 1
         },
         "top": [
           "Mewtwo (uncommon 8)",
@@ -3540,7 +3540,7 @@
         "top": [
           "Pikachu (uncommon 8)",
           "Raichu (uncommon 9)",
-          "Magnemite (uncommon 9)"
+          "Zapdos (uncommon 9)"
         ]
       },
       {
@@ -4164,8 +4164,8 @@
           "miss": 0,
           "common": 0,
           "uncommon": 0,
-          "rare": 12,
-          "rr": 12,
+          "rare": 13,
+          "rr": 11,
           "ir": 13,
           "sir": 2,
           "pull": 0

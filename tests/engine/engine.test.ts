@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { mentionsDraw } from "@/engine/card-text";
-import { baseSpeciesKey } from "@/engine/species";
+import { baseSpeciesKey, displaySpeciesName } from "@/engine/species";
 import { APP_NAME } from "@/config/app";
 import { TIER_POINTS, type Tier } from "@/contract";
 import { remainingMs } from "@/engine/clock";
@@ -79,6 +79,39 @@ describe("species and card text", () => {
     expect(baseSpeciesKey("Mew")).toBe("mew");
   });
 
+  it("collapses Platinum suffixes and Unown letters without merging real species", () => {
+    expect(baseSpeciesKey("Charizard G")).toBe("charizard");
+    expect(baseSpeciesKey("Alakazam E4")).toBe("alakazam");
+    expect(baseSpeciesKey("Alakazam 4")).toBe("alakazam");
+    expect(baseSpeciesKey("Machamp GL")).toBe("machamp");
+    expect(baseSpeciesKey("Machamp Gl")).toBe("machamp");
+    expect(baseSpeciesKey("Milotic C")).toBe("milotic");
+    expect(baseSpeciesKey("Blaziken FB")).toBe("blaziken");
+    expect(baseSpeciesKey("Unown Q")).toBe("unown");
+    expect(baseSpeciesKey("Unown [A]")).toBe("unown");
+    expect(baseSpeciesKey("Unown !")).toBe("unown");
+    expect(baseSpeciesKey("Unown")).toBe("unown");
+    expect(baseSpeciesKey("Porygon2")).toBe("porygon2");
+    expect(baseSpeciesKey("Porygon-Z")).toBe("porygon-z");
+  });
+
+  it("keeps official punctuation on the names the player sees", () => {
+    expect(displaySpeciesName("mr mime")).toBe("Mr. Mime");
+    expect(displaySpeciesName("mr rime")).toBe("Mr. Rime");
+    expect(displaySpeciesName("mime jr")).toBe("Mime Jr.");
+    expect(displaySpeciesName("farfetchd")).toBe("Farfetch'd");
+    expect(displaySpeciesName("sirfetchd")).toBe("Sirfetch'd");
+    expect(displaySpeciesName("type null")).toBe("Type: Null");
+    expect(displaySpeciesName("flabebe")).toBe("Flabébé");
+    expect(displaySpeciesName("kommo-o")).toBe("Kommo-o");
+    expect(displaySpeciesName("hakamo-o")).toBe("Hakamo-o");
+    expect(displaySpeciesName("jangmo-o")).toBe("Jangmo-o");
+    expect(displaySpeciesName("ho-oh")).toBe("Ho-Oh");
+    expect(displaySpeciesName("porygon-z")).toBe("Porygon-Z");
+    expect(displaySpeciesName("nidoran female")).toBe("Nidoran♀");
+    expect(displaySpeciesName("nidoran male")).toBe("Nidoran♂");
+  });
+
   it("detects draw and draws without matching unrelated words", () => {
     expect(mentionsDraw(["Each player draws 4 cards."])).toBe(true);
     expect(mentionsDraw(["Draw 2 cards."])).toBe(true);
@@ -137,6 +170,23 @@ describe("matching", () => {
       answers: [sets[0]!],
     });
     expect(setHit).toMatchObject({ status: "valid", name: "Base" });
+  });
+
+  it("accepts punctuated and plain spellings of the same species", () => {
+    const pairs: [string, string, string][] = [
+      ["pokemon:mr-mime", "Mr. Mime", "Mr Mime"],
+      ["pokemon:farfetchd", "Farfetch'd", "Farfetchd"],
+      ["pokemon:type-null", "Type: Null", "Type Null"],
+      ["pokemon:flabebe", "Flabébé", "Flabebe"],
+      ["pokemon:kommo-o", "Kommo-o", "Kommo o"],
+      ["pokemon:nidoran-f", "Nidoran♀", "Nidoran Female"],
+      ["pokemon:nidoran-m", "Nidoran♂", "Nidoran Male"],
+    ];
+    for (const [id, proper, plain] of pairs) {
+      const answers = [entity(id, proper, "pokemon")];
+      expect(ask({ raw: proper, answers }), proper).toMatchObject({ status: "valid", entityId: id });
+      expect(ask({ raw: plain, answers }), plain).toMatchObject({ status: "valid", entityId: id });
+    }
   });
 
   it("matches Pokémon diacritics to the catalog name", () => {

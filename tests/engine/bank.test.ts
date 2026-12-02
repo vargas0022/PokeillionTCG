@@ -109,6 +109,10 @@ describe("reviewed days", () => {
           expect(answer.points).toBeLessThanOrEqual(band.max);
           expect(answer.points).not.toBeLessThan(5);
         }
+        if (file === "day-23.json" && prompt.idx === 0) {
+          const unown = prompt.answers.filter((answer) => baseSpeciesKey(answer.displayName) === "unown");
+          expect(unown).toHaveLength(1);
+        }
         if (pulls.length === 1) {
           const pull = pulls[0]!;
           expect(pull.points).toBe(30);

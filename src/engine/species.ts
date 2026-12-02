@@ -48,11 +48,54 @@ export function baseSpeciesKey(raw: string): string {
     }
   }
   key = stripMechanicSuffix(key.replace(/ [xy]$/, "").trim());
+  key = stripPlatinumSuffix(key);
+  return collapseUnown(key);
+}
+
+/** Platinum-era tags that follow a real species: "Charizard G", "Alakazam 4". */
+const PLATINUM = new Set(["g", "gl", "c", "e4", "fb", "4"]);
+
+function stripPlatinumSuffix(key: string): string {
+  const parts = key.split(" ").filter((part) => part.length > 0);
+  while (parts.length > 1 && PLATINUM.has(parts[parts.length - 1] ?? "")) parts.pop();
+  return parts.join(" ");
+}
+
+/** "Unown Q", "Unown [A]", and "Unown !" are one species. */
+function collapseUnown(key: string): string {
+  if (key === "unown") return key;
+  const rest = key.startsWith("unown ") ? key.slice("unown ".length) : "";
+  if (/^[a-z!?]$/.test(rest)) return "unown";
   return key;
 }
 
+/**
+ * Names whose official spelling is not a title-case of the normalized key.
+ * The key stays punctuation-free so "Mr Mime" and "Mr. Mime" still match.
+ */
+const CANONICAL_DISPLAY: Record<string, string> = {
+  "mr mime": "Mr. Mime",
+  "mr rime": "Mr. Rime",
+  "mime jr": "Mime Jr.",
+  farfetchd: "Farfetch'd",
+  sirfetchd: "Sirfetch'd",
+  "type null": "Type: Null",
+  flabebe: "Flabébé",
+  "kommo-o": "Kommo-o",
+  "hakamo-o": "Hakamo-o",
+  "jangmo-o": "Jangmo-o",
+  "ho-oh": "Ho-Oh",
+  "porygon-z": "Porygon-Z",
+  porygon2: "Porygon2",
+  "nidoran female": "Nidoran♀",
+  "nidoran male": "Nidoran♂",
+  "pichu bros": "Pichu Bros.",
+};
+
 /** Title-case a collapsed species key for the answer the player sees. */
 export function displaySpeciesName(key: string): string {
+  const canonical = CANONICAL_DISPLAY[key];
+  if (canonical) return canonical;
   return key
     .split(" ")
     .map((word) => {

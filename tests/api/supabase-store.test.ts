@@ -246,6 +246,18 @@ describe("SupabaseGameStore", () => {
     expect(db.log).toContain("day_prompts.order:idx");
   });
 
+  it("orders pick counts by prompt fingerprint and entity id", async () => {
+    const db = new MockDb();
+    db.tables.set("answer_pick_counts", [
+      { prompt_fingerprint: "fp", entity_id: "pokemon:b", picks: 2 },
+      { prompt_fingerprint: "fp", entity_id: "pokemon:a", picks: 4 },
+    ]);
+    const store = new SupabaseGameStore(db as never);
+    await expect(store.getPicks("fp")).resolves.toEqual({ "pokemon:a": 4, "pokemon:b": 2 });
+    expect(db.log).toContain("answer_pick_counts.order:prompt_fingerprint");
+    expect(db.log).toContain("answer_pick_counts.order:entity_id");
+  });
+
   it("surfaces RPC errors", async () => {
     const db = new MockDb();
     db.rpcResult = { data: null, error: { message: "boom" } };
